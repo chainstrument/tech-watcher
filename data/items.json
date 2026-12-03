@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-02T04:10:20.458Z",
+  "updatedAt": "2026-12-03T08:49:14.812Z",
   "items": [
+    {
+      "id": "992686e9c7cda3b9",
+      "sourceId": "simonwillison",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "publishedAt": "2026-12-03T05:06:41.000Z",
+      "rawContent": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/eastdakota/status/2128329678633287903\">Matthew Prince</a>, Cloudflare CEO, on <a href=\"https://twitter.com/anthropicai/status/2128328091781226844\">the Joint statement</a> from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/apple\">apple</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/encryption\">encryption</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/oracle\">oracle</a>, <a href=\"https://simonwillison.net/tags/microsoft\">microsoft</a>, <a href=\"https://simonwillison.net/tags/security\">security</a>, <a href=\"https://simonwillison.net/tags/google\">google</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/amazon\">amazon</a>, <a href=\"https://simonwillison.net/tags/cloudflare\">cloudflare</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.803Z"
+    },
+    {
+      "id": "bc499e212893359d",
+      "sourceId": "hackernews",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "publishedAt": "2026-12-03T03:55:54.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.680Z"
+    },
+    {
+      "id": "70f15eaf69d2d8ff",
+      "sourceId": "simonwillison",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "publishedAt": "2026-12-02T23:59:03.000Z",
+      "rawContent": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>\n<p><lite-youtube videoid=\"gRBVV3mzfgA\" js-api=\"js-api\"\n  title=\"Datasette Charts: Datasette Advent Day 2\"\n  playlabel=\"Play: Datasette Charts: Datasette Advent Day 2\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.803Z"
+    },
+    {
+      "id": "e7398d2446d88f07",
+      "sourceId": "hackernews",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "publishedAt": "2026-12-02T21:26:00.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.680Z"
+    },
+    {
+      "id": "e08fbd48b04ee7ac",
+      "sourceId": "simonwillison",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "publishedAt": "2026-12-02T20:09:05.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p>\n        <p>Several neat new features in today's Datasette alpha:</p>\n<ul>\n<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li>\n<li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</li>\n<li>On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.</li>\n<li>This new column ordering is reflected in the URL, but is also be saved to <code>localStorage</code> so that when you return to a table it remembers your preferences.</li>\n<li>Related rows are displayed using a label. Datasette defaults to using a <code>name</code> or <code>column</code> table, but this release introduces the ability to configure a template like <code>{first_name} {last_name}</code> which brings in label data from more than one column.</li>\n<li>The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.</li>\n</ul>\n<p>Here's a short video showing how the new column sorting interface works:</p>\n<video controls playsinline preload=\"none\" width=\"1920\" height=\"1046\" poster=\"https://static.simonwillison.net/static/2026/column-drag-drop.webp\">\n  <source src=\"https://static.simonwillison.net/static/2026/column-drag-drop.mp4\" type=\"video/mp4\">\n</video>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.803Z"
+    },
+    {
+      "id": "e03f220265126b44",
+      "sourceId": "hackernews",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "publishedAt": "2026-12-02T19:24:41.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.680Z"
+    },
+    {
+      "id": "a631707a165c2178",
+      "sourceId": "github-blog",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "rawContent": "<p>Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure?</p>\n<p>AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies. As AI-generated code scales across repositories and languages, security becomes increasingly critical. From January to October 2026, GitHub detected over 200 million vulnerabilities, based on internal data. This represents a 100% increase year over year, underscoring the growing need to secure code at scale.</p>\n<p>Keeping your application secure means checking code as you build, reviewing changes before they merge, and looking for risks across the wider project. That's why GitHub combines <a href=\"https://github.blog/changelog/2025-10-28-copilot-coding-agent-now-automatically-validates-code-security-and-quality/?utm_source=agentic-security-blog-security-check-changelog&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">built-in security checks</a> with different kinds of analysis and gives you ways to investigate findings and apply fixes where you're already coding.</p>\n<p>Let's follow a change from the agent session to the pull request and the wider codebase. Along the way, you'll see how to build security into your own development workflow on GitHub. These aren't one-time checks or growing backlogs of findings. Instead, it's an ongoing process of finding vulnerabilities followed by evaluating and applying suggested fixes, without switching between disconnected tools.</p>\n<h2 id=\"the-agent-says-its-done-what-did-it-miss\" tabindex=\"-1\"><span id=\"h-the-agent-says-it-s-done-what-did-it-miss\"></span><a class=\"heading-link\" href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/#the-agent-says-its-done-what-did-it-miss\">The agent says it's done. What did it miss?<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Just because an agent says it's finished the work doesn't mean it's safe. Your change can pass every test and still carry a security risk.</p>\n<p>Consider an example where your agent updates a PHP search endpoint and builds the database query by inserting the search text directly into the SQL. Ordinary searches still work, so you'd only catch the problem by reading the code closely and asking why the agent built the query that way. But that search text could change the SQL itself and give attackers a way to access your data.</p>\n<p>Reading every line to find a problem like this is slow, and these kinds of errors are easy to miss. A <a href=\"https://github.blog/changelog/2026-07-14-security-reviews-now-available-in-the-github-copilot-app/?utm_source=agentic-security-blog-local-security-review-changelog&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">local security review</a> can do that first pass for you. Before you open a pull request, run <code>/security-review</code> in the Copilot app, Copilot CLI, or Copilot Chat in VS Code on your active changes.</p>\n<p>The review returns prioritized findings and remediation suggestions. It's focused on your local changes, not a full repository audit, and the review itself doesn't edit your code. You can ask Copilot to explain a finding or try a fix in your working copy.</p>\n<p>For your PHP endpoint, the review could flag SQL injection. As a fix, it might suggest a parameterized query, which keeps the SQL instructions separate from the user's search value. You can then apply the fix and test that ordinary searches still work and crafted input can no longer alter the query.</p>\n<h2 id=\"your-pull-request-is-open-what-could-still-slip-through\" tabindex=\"-1\"><span id=\"h-your-pull-request-is-open-what-could-still-slip-through\"></span><a class=\"heading-link\" href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/#your-pull-request-is-open-what-could-still-slip-through\">Your pull request is open. What could still slip through?<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>While a local review is valuable, the pull request is the next checkpoint, and it has its own weak spot: reviewers can suggest and commit changes of their own, and any one of them could introduce a new risk. Your team still needs a check that runs on every pull request before code gets merged.</p>\n<p>CodeQL is the foundation of GitHub Code Security's pull request checks. Complementary AI-powered scanning builds on that base, extending coverage to additional languages and vulnerability patterns.</p>\n<p>These two kinds of analysis work in different ways:</p>\n<ul>\n<li>CodeQL builds a database representing the code, then runs queries over that representation to identify potential problems. Its default query suite is designed for high precision and few false positives.</li>\n<li><a href=\"https://docs.github.com/en/enterprise-cloud@latest/code-security/concepts/code-scanning/ai-powered-security-detections?utm_source=agentic-security-blog-ai-scan-docs&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">AI Scanning</a> uses agents to explore the repository and reason about how the code works. Rather than relying only on predefined queries, it can investigate unfamiliar attack patterns and vulnerabilities in business logic, including in additional languages outside CodeQL's coverage.</li>\n</ul>\n<p>In our example, PHP is one of those additional languages outside of CodeQL's coverage. AI Scanning checks the endpoint on the pull request and any findings come with suggested fixes for you or your reviewers to evaluate.</p>\n<h2 id=\"what-about-the-code-you-didnt-touch\" tabindex=\"-1\"><span id=\"h-what-about-the-code-you-didn-t-touch\"></span><a class=\"heading-link\" href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/#what-about-the-code-you-didnt-touch\">What about the code you didn't touch?<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Pull request checks examine code that's new or changing, but they don't scan what's already there. Older code can go unchecked for months or years, and even code that appeared to be safe when it shipped may not hold up as attackers find new techniques.</p>\n<p>In our example, an older part of the application builds database queries too, and nobody has changed it in months. It may carry the same kind of risk as the endpoint you just fixed, and no pull request will ever bring it up for review.</p>\n<p>To look at code like that, if you have write access to a repository, you can run <a href=\"https://docs.github.com/en/enterprise-cloud@latest/code-security/concepts/code-scanning/ai-scan-for-repositories?utm_source=agentic-security-blog-standard-ai-scan-docs&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">Standard AI Scan</a> on its default branch.</p>\n<p>The scan uses a proprietary harness with multiple models when available. Rather than reading every file in full, its agent searches the project and selects files and functions to examine within a time budget. It can examine languages CodeQL supports as well as those outside its coverage.</p>\n<p>When the scan finishes, findings from the repository AI Scan appear alongside CodeQL alerts in the code scanning backlog. When CodeQL alerts already cover the same issue, AI Scan suppresses the duplicate findings.</p>\n<p>From there, you can assign these alerts, link issues, include them in <a href=\"https://docs.github.com/en/code-security/concepts/security-at-scale/about-security-campaigns?utm_source=agentic-security-blog-security-campaign-docs&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">security campaigns</a>, and use supported autofix workflows.</p>\n<p>If you're working in the Copilot app, the <a href=\"https://docs.github.com/en/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts?utm_source=agentic-security-blog-gh-security-extension-docs&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">GitHub security extension</a> brings all code scanning alerts into a security canvas. You can find alerts, ask Copilot to explain them, and work on fixes without leaving the app. The same canvas supports the local security review we used earlier, so you can check new changes and act on existing alerts in one place.</p>\n<p><img src=\"https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png\" alt=\"The security canvas in the GitHub Copilot app showing local security review and code scanning findings\"></p>\n<h2 id=\"your-critical-project-warrants-another-look\" tabindex=\"-1\"><span id=\"h-your-critical-project-warrants-another-look\"></span><a class=\"heading-link\" href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/#your-critical-project-warrants-another-look\">Your critical project warrants another look<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>For most work, the checks you've seen so far are enough. But regular scanning is built to work within practical limits, such as time and scope. In some situations, such as a major release or an audit, you can't afford to leave any stone unturned.</p>\n<p>Suppose the example application is approaching a critical release. You've checked the endpoint and scanned the wider codebase, but the stakes of this release call for the most thorough investigation possible before shipping.</p>\n<p>Deep Scan, which is powered by Microsoft's <a href=\"https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/?utm_source=agentic-security-blog-mdash-blog&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026\">Codename MDASH</a> and currently in private preview, is intended for higher-attention situations such as release testing and audits. Like Standard AI Scan, you run it on a repository with a click.</p>\n<p>CodeQL, Standard AI Scan, and Deep Scan alerts all share the same backlog and come with fix suggestions. Agentic autofix works across all three, as well as partner tools, helping you turn findings into fixes within a shared workflow.</p>\n<h2 id=\"build-with-security-in-the-loop\" tabindex=\"-1\"><span id=\"h-build-with-security-in-the-loop\"></span><a class=\"heading-link\" href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/#build-with-security-in-the-loop\">Build with security in the loop<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Whether you're writing code yourself or working with an agent, these security checks help you evaluate what you're building from your first local change through to the codebase you maintain. You can use focused, local reviews while you build, complementary CodeQL and AI-powered analysis on pull requests, and broader, hybrid scans to look beyond what's recently changed, all within the same GitHub workflow.</p>\n<p>No single green check certifies the whole codebase, but together, these approaches give you more chances to find issues and provide a clearer path from a finding to a fix you have reviewed.</p>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<table aria-labelledby=\"build-with-security-in-the-loop\"><thead><tr><th scope=\"col\">Feature</th><th scope=\"col\">When to use it</th></tr></thead><tbody><tr><td>Local security review (<code>/security-review</code>)</td><td>Review your active changes for vulnerabilities before opening a pull request.</td></tr><tr><td>CodeQL and AI Scanning</td><td>Check pull requests for vulnerabilities in new or changed code before merging.</td></tr><tr><td>Standard AI Scan</td><td>Scan your repository's default branch for risks in code that hasn't changed recently.</td></tr><tr><td>Deep Scan</td><td>Run a more thorough scan for higher-attention situations, such as release testing or an audit.</td></tr></tbody></table>\n<h2 id=\"put-security-into-your-next-change\" tabindex=\"-1\"><span id=\"h-put-security-into-your-next-change\"></span><a class=\"heading-link\" href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/#put-security-into-your-next-change\">Put security into your next change<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Next time you work with an agent, <a href=\"https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions?utm_source=agentic-security-blog-security-review-app-docs&#x26;utm_medium=blog&#x26;utm_campaign=post-universe-2026#using-security-review-in-app-sessions\">run <code>/security-review</code></a> in the Copilot app, Copilot CLI, or Copilot Chat in VS Code to check your changes for vulnerabilities before opening a pull request.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:14.001Z"
+    },
+    {
+      "id": "7a6ada97debcfda0",
+      "sourceId": "hackernews",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "publishedAt": "2026-12-02T15:52:27.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.680Z"
+    },
     {
       "id": "4a0fd1ab16939d32",
       "sourceId": "hackernews",
@@ -90,6 +170,16 @@
       "rawContent": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/neversitdull/status/2127633937069682742\">Josh Dunsterville</a>, responding to <a href=\"https://grok.com/news/cursor-is-now-grok-build\">Cursor is now Grok Build</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/grok\">grok</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/cursor\">cursor</a></p>",
       "status": "nouveau",
       "createdAt": "2026-12-02T04:10:19.755Z"
+    },
+    {
+      "id": "f719cf34b98d8b12",
+      "sourceId": "hackernews",
+      "title": "The E-ink Computing Challenge",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "publishedAt": "2026-11-30T20:30:18.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-03T08:49:13.680Z"
     },
     {
       "id": "aae6faff2ab073b3",
@@ -4910,96 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-02T13:41:35.654Z"
-    },
-    {
-      "id": "00f1e1bc55443ac1",
-      "sourceId": "hackernews",
-      "title": "Shimano Bicycle Museum Review",
-      "url": "https://inrng.com/2026/10/shimano-bicycle-museum/",
-      "publishedAt": "2026-10-02T05:12:58.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-02T13:41:35.654Z"
-    },
-    {
-      "id": "d315aa5bb99e76d8",
-      "sourceId": "hackernews",
-      "title": "Several vulnerabilities have been discovered in the Linux kernel",
-      "url": "https://lwn.net/Articles/1097401/",
-      "publishedAt": "2026-10-01T23:10:44.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-02T13:41:35.654Z"
-    },
-    {
-      "id": "e13eb55edf540c62",
-      "sourceId": "hackernews",
-      "title": "Court agrees with EFF: Utah's VPN law demands a technical impossibility",
-      "url": "https://www.eff.org/deeplinks/2026/10/court-agrees-eff-utahs-vpn-law-demands-technical-impossibility",
-      "publishedAt": "2026-10-01T22:23:07.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-03T12:21:03.254Z"
-    },
-    {
-      "id": "9b9edebdd384270d",
-      "sourceId": "hackernews",
-      "title": "Pi 1.0",
-      "url": "https://earendil.com/posts/pi-1-0/",
-      "publishedAt": "2026-10-01T19:33:05.000Z",
-      "rawContent": "Related: <i>Pi Durable</i> - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49925969",
-      "status": "nouveau",
-      "createdAt": "2026-10-02T13:41:35.654Z"
-    },
-    {
-      "id": "a0c03d16e7252ace",
-      "sourceId": "github-blog",
-      "title": "10 technical talks I’m excited about at GitHub Universe 2026",
-      "url": "https://github.blog/news-insights/company-news/10-technical-talks-im-excited-about-at-github-universe-2026/",
-      "publishedAt": "2026-10-01T15:07:16.000Z",
-      "rawContent": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.0 Transitional//EN\" \"http://www.w3.org/TR/REC-html40/loose.dtd\">\n<html><body><p class=\"wp-block-paragraph\">I&rsquo;m looking for ideas I can take back to my own work, from verifying agent-written code and securing dependencies to building software that works where internet access is unreliable.</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are more sessions at <a href=\"https://githubuniverse.com/?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\">GitHub Universe</a> than I can fit into two days. To narrow the list, I built my agenda around questions I&rsquo;m working through right now:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>How do we know an agent&rsquo;s code works?</li>\n\n\n\n<li>What should it remember?</li>\n\n\n\n<li>What are we trusting every time we install a dependency?</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">That puts agent memory, evaluations, and permissions high on my list. I&rsquo;m also making room for JavaScript tooling and building software where internet access is unreliable. Here are my 10 picks.</p>\n\n\n\n<h2 id=\"h-what-happens-behind-the-scenes-when-you-run-npm-install\" class=\"wp-block-heading\">What happens behind the scenes when you run npm install</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Most of us use npm, but the truth is that many of us rarely stop to think about the people, permissions, and release processes behind the packages it pulls in. Karen Li and Leo Balter from GitHub will trace those dependencies through the systems that publish and protect them. I&rsquo;m interested in what npm audit can&rsquo;t catch, and where package provenance and OpenID Connect fit into the picture.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1777602763278001LSdB?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\">View the full session description &gt;</a></p>\n\n\n\n<h2 id=\"h-how-github-taught-copilot-to-remember-and-when-to-forget\" class=\"wp-block-heading\">How GitHub taught Copilot to remember and when to forget</h2>\n\n\n\n<p class=\"wp-block-paragraph\">GitHub researchers Cooper Nederhood and Alejandro Carderera built a benchmark from sequences of real pull requests and found that accumulated context can hurt performance. We expend a lot of effort deciding what context to give an agent. I want to understand what to not give. They&rsquo;ll cover how that research informs their work on agent memory, including features still in development.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1777557576923001fNOZ?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\">View the full session description &gt;</a></p>\n\n\n\n<h2 id=\"h-treat-your-ai-context-as-infrastructure\" class=\"wp-block-heading\">Treat your AI context as infrastructure</h2>\n\n\n\n<p class=\"wp-block-paragraph\">You&rsquo;ve written instructions, built and installed skills, and added your MCP servers. It works for you. How do you make that context useful across a team? Christopher Harrison from GitHub will break down what each tool is good for and how to distribute the right context consistently as your setup grows.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1778275240014001huB4?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\">View the full session description &gt;</a></p>\n\n\n\n<h2 id=\"h-open-pull-requests-don-t-merge-them-fine-grained-authorization-for-hosted-mcp-servers\" class=\"wp-block-heading\">Open pull requests, don&rsquo;t merge them: Fine-grained authorization for hosted MCP servers</h2>\n\n\n\n<p class=\"wp-block-paragraph\">&ldquo;Open a pull request, but do not merge&rdquo; is a boundary I want enforced in permissions. Putting it in an instructions file feels like an inadequate setup. Nick Taylor from Pomerium will demonstrate an identity-aware proxy that adds per-identity authorization in front of a hosted MCP server without changing the upstream server. I want to see how the rule holds up when an agent actually tries to act.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1777489102123001ThSM?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\">View the full session description &gt;</a></p>\n\n\n\n<h2 id=\"h-your-benchmark-is-lying-what-evals-actually-look-like\" class=\"wp-block-heading\">Your benchmark is lying: What evals actually look like</h2>\n\n\n\n<p class=\"wp-block-paragraph\">A model can score well on a benchmark and still disappoint developers using it. Walker Chabbott from GitHub and Julia Kasper from Microsoft will show how Copilot evaluates models in production, including what the team measures and what they stopped measuring. Metrics help us and models make real decisions, so understanding what to measure is more important than ever. This session is a Sandbox Session, so I&rsquo;m looking forward to working through the question of what makes an evaluation useful.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1776460904386001a8nL?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\">View the full session description &gt;</a></p>\n\n\n\n<h2 id=\"h-beyond-pass-or-fail-how-agents-verify-ai-generated-code-nbsp\" class=\"wp-block-heading\">Beyond pass or fail: How agents verify AI-generated code&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The test passed so why is the app still broken? Safe to say we&rsquo;ve all been there. Jeff An from Momentic will explore how agents investigate applications, reproduce unexpected behavior, and distinguish product bugs from broken tests or infrastructure failures. &nbsp;I&rsquo;m especially interested in the deterministic controls that limit what those agents can do while they investigate.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1787615869752001IyaJ?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">View the full session description &gt;</a> <a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1787615869752001IyaJ\" target=\"_blank\" rel=\"noopener\"></a>&nbsp;</p>\n\n\n\n<h2 id=\"h-the-2-a-m-rca-agent-architecting-ai-that-investigates-not-hallucinates-nbsp\" class=\"wp-block-heading\">The 2 a.m. RCA Agent: Architecting AI that investigates, not hallucinates&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">In the architecture Achin Gupta from Intuit and Divya Mahajan from Amazon will present, deterministic code handles signal collection, topology traversal, correlation, and scoring. The language model narrates the evidence. That&rsquo;s a clear split of responsibilities, and I want to understand the decisions behind it.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1777687372042001GE87?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">View the full session description &gt;</a> &nbsp;</p>\n\n\n\n<h2 id=\"h-disrupting-supply-chain-attacks-a-threat-framework-for-github-actions-nbsp\" class=\"wp-block-heading\">Disrupting supply chain attacks: A threat framework for GitHub Actions&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">&nbsp;A workflow with access to credentials and the ability to publish a release is an attractive target.&nbsp;Steve Glass and Greg Ose from GitHub will map supply chain attack techniques to GitHub Actions controls, covering the ecosystem, workflow attack surface, and runner infrastructure. I want a clearer picture of where to put defenses in a pipeline I&rsquo;d trust with a release.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1777658986177001QNCH?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">View the full session description &gt;</a> &nbsp;</p>\n\n\n\n<h2 id=\"h-one-cli-to-replace-your-entire-javascript-toolchain-nbsp\" class=\"wp-block-heading\">One CLI to replace your entire JavaScript toolchain&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">&ldquo;Your entire JavaScript toolchain&rdquo; is a bold statement. I&rsquo;m glad this session includes a real migration. Alexander Lichter from VoidZero will walk through Vite+, an open source CLI for managing the front-end toolchain. Bundling, testing, linting, formatting, runtime management: there&rsquo;s plenty of configuration in that list. I want to see what Vite+ replaces today, what I&rsquo;d need to manage separately, and what&rsquo;s on the roadmap.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1776349155958001oTwn?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">View the full session description &gt;</a> &nbsp;</p>\n\n\n\n<h2 id=\"h-lessons-from-building-tech-in-a-low-connectivity-community-nbsp\" class=\"wp-block-heading\">Lessons from building tech in a low-connectivity community&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Alex Junior Antwi from Braveon AI will share lessons from building CarbonSight for low-connectivity communities in Ghana. There is a long list of concerns when building for less-than-ideal connectivity scenarios, and shouldn&rsquo;t we all build for our least-connected users? I&rsquo;m very excited about the offline demo on this one.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1775902696655001nnFo?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">View the full session description &gt;</a> &nbsp;</p>\n\n\n\n<h2 id=\"h-come-build-a-skill-with-us-nbsp\" class=\"wp-block-heading\">Come build a skill with us&nbsp;</h2>\n\n\n\n<p class=\"wp-block-paragraph\">I&rsquo;ll also join Shishir Tewari from Procore for <a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1785179690271001xi4A?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">Build once, run on any agent: a practical guide to agent skills</a>. I&rsquo;ll bring the skills I&rsquo;ve built for recurring work; Shishir will bring his experience building skills for a production data engineering team. We&rsquo;ll explore when a workflow belongs in a reusable skill. If you&rsquo;re tired of repeating yourself to your coding agent and want to understand what makes a skill useful in both your work and personal projects, come join us.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Want to see what else is happening at Universe? Think about the topics you are prioritizing, then check out the <a href=\"https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">rest of the schedule here and add sessions to your agenda</a>. And if you haven&rsquo;t registered yet, there&rsquo;s still time to <a href=\"https://githubuniverse.com/pricing?utm_source=GitHub&amp;utm_medium=Blog&amp;utm_campaign=Tech_content_uni_26\" target=\"_blank\" rel=\"noreferrer noopener\">pick up in-person or virtual passes</a>. I hope to see you there October 28&ndash;29!</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n</body></html>\n<p>The post <a href=\"https://github.blog/news-insights/company-news/10-technical-talks-im-excited-about-at-github-universe-2026/\">10 technical talks I’m excited about at GitHub Universe 2026</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>\n",
-      "status": "nouveau",
-      "createdAt": "2026-10-02T13:41:36.206Z"
-    },
-    {
-      "id": "916493f77794f23e",
-      "sourceId": "hackernews",
-      "title": "Google breaks promise to provide 10 years of updates to Chromebooks",
-      "url": "https://www.osnews.com/story/146052/google-breaks-promise-to-provide-10-years-of-updates-to-chromebooks/",
-      "publishedAt": "2026-10-01T12:55:27.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-01T14:19:35.427Z"
-    },
-    {
-      "id": "95a993d6f6d60068",
-      "sourceId": "hackernews",
-      "title": "How to speed up the Rust compiler in September 2026",
-      "url": "https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html",
-      "publishedAt": "2026-10-01T12:44:38.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-01T14:19:35.427Z"
-    },
-    {
-      "id": "812e03c1711e8c6b",
-      "sourceId": "hackernews",
-      "title": "StreetComplete on iOS is now in public beta",
-      "url": "https://github.com/streetcomplete/StreetComplete/issues/5421",
-      "publishedAt": "2026-10-01T10:59:57.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-01T14:19:35.427Z"
-    },
-    {
-      "id": "8fac3ce4d39c6ea9",
-      "sourceId": "hackernews",
-      "title": "GPT-Synopsys: Frontier Intelligence to Revolutionize Chip Design",
-      "url": "https://news.synopsys.com/2026-09-30-OpenAI-and-Synopsys-Announce-GPT-Synopsys-Frontier-Intelligence-to-Revolutionize-Chip-Design",
-      "publishedAt": "2026-10-01T10:21:36.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-01T14:19:35.427Z"
     }
   ]
 }
