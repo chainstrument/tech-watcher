@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-03T08:49:14.812Z",
+  "updatedAt": "2026-12-04T15:45:30.753Z",
   "items": [
+    {
+      "id": "9b1494fde5c4d1ea",
+      "sourceId": "hackernews",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.813Z"
+    },
+    {
+      "id": "493b441875d45f21",
+      "sourceId": "hackernews",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "publishedAt": "2026-12-04T11:50:20.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.813Z"
+    },
+    {
+      "id": "2520017ce5d2915b",
+      "sourceId": "hackernews",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.813Z"
+    },
+    {
+      "id": "8353aa64d63f60dc",
+      "sourceId": "hackernews",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "publishedAt": "2026-12-04T09:15:31.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.813Z"
+    },
+    {
+      "id": "be1b86c481c302c6",
+      "sourceId": "simonwillison",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "publishedAt": "2026-12-03T23:59:21.000Z",
+      "rawContent": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column\">added in Datasette 1.0a47</a>), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>\n<p><lite-youtube videoid=\"i3dfR7xm3iI\" js-api=\"js-api\"\n  title=\"Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n  playlabel=\"Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n> </lite-youtube></p>\n\n<p>In this video I used this <code>uvx</code> command to launch Datasette without needing to first install it:</p>\n<pre><code>uvx --pre datasette sightings.db --create --root\n</code></pre>\n<p>The <code>--pre</code> gets me the latest Datasette alpha, <code>--create</code> causes it to create that <code>sightings.db</code> database if it does not yet exist, and the <code>--root</code> option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.959Z"
+    },
+    {
+      "id": "3f8f9530725e6024",
+      "sourceId": "changelog",
+      "title": "My wife made me build this",
+      "url": "https://changelog.com/podcast/694",
+      "publishedAt": "2026-12-03T20:00:00.000Z",
+      "rawContent": "<p>John Nunemaker’s wife asked for a better sign-up tool at a cat cafe. He typed what she needed into his phone, and by the time they got home, it worked. My friend John is back. He runs almost everything through Codex now, even being on call from his phone. We get into why AI multiplies the taste you already have, why I think context is the new UI, and why secrets should work like leases. John tells me about a review loop that ran for six hours and wrote two thousand extra lines of code, and why clear is kind, to agents and people alike.</p>\n<p><a href=\"https://changelog.zulipchat.com/#narrow/stream/456187-interviews\">Join the discussion</a></p><p><a href=\"https://changelog.com/++\" rel=\"payment\">Changelog++</a> members save 11 minutes on this episode because they made the ads disappear. Join today!</p><p>Sponsors:</p><p><ul><li><a href=\"https://clickhouse.com/observability\">ClickHouse Observability</a> – Fully managed observability for SREs and their agents. Send OpenTelemetry to a managed OTLP endpoint; ClickHouse runs ingestion, schema, scaling. Full-fidelity logs, metrics and traces (no sampling), no separate cardinality charge. Public beta: $0.10/GB logs and traces, $0.05 per million metric points (half of standard), 30-day retention.\n</li>\n<li><a href=\"https://coder.com/\">Coder.com</a> – Secure environments where devs and agents work in parallel. Open by design. Secure by default.\n</li>\n<li><a href=\"https://fingerprint.com/\">Fingerprint</a> – Detect threats, AI agents, and bots with device intelligence.\n</li>\n<li><a href=\"https://parallel.ai\">Parallel</a> – Web infrastructure for AI to search, extract, monitor, and reason over the world’s information.\n</li>\n<li><a href=\"https://fly.io/\">Fly.io</a> – <strong>The home of Changelog.com</strong> — Computers for agents, from sandboxes to production. Give your agent its own hardware-isolated Linux computer. Deploy what it builds without changing platforms.\n</li>\n</ul></p><p>Featuring:</p><ul><li>John Nunemaker &ndash; <a href=\"https://johnnunemaker.com/\" rel=\"external ugc\">Website</a>, <a href=\"https://github.com/jnunemaker\" rel=\"external ugc\">GitHub</a>, <a href=\"https://www.linkedin.com/in/jnunemaker\" rel=\"external ugc\">LinkedIn</a>, <a href=\"https://x.com/jnunemaker\" rel=\"external ugc\">X</a></li><li>Adam Stacoviak &ndash; <a href=\"https://adamstacoviak.com/\" rel=\"external ugc\">Website</a>, <a href=\"https://github.com/adamstac\" rel=\"external ugc\">GitHub</a>, <a href=\"https://www.linkedin.com/in/adamstacoviak\" rel=\"external ugc\">LinkedIn</a>, <a href=\"https://changelog.social/@adam\" rel=\"external ugc\">Mastodon</a>, <a href=\"https://x.com/adamstac\" rel=\"external ugc\">X</a></li></ul></p><p>Show Notes:</p><p><ul>\n<li><a href=\"https://pitchin.now\">Pitch In Now</a></li>\n<li><a href=\"https://flare.am\">Flare</a></li>\n<li><a href=\"https://www.flippercloud.io\">Flipper Cloud</a></li>\n<li><a href=\"https://fireside.fm\">Fireside</a></li>\n<li><a href=\"https://boxoutsports.com\">Box Out Sports</a></li>\n<li><a href=\"https://openai.com/codex/\">Codex</a></li>\n<li><a href=\"https://www.dwarkesh.com/p/openai-huggingface\">The Rise and Fall of Agent Civilizations (Dwarkesh Patel)</a></li>\n<li><a href=\"https://www.christianbook.com/boundaries-with-kids-henry-cloud/9780310243151/pd/43157\">Boundaries with Kids (Henry Cloud and John Townsend)</a></li>\n<li><a href=\"https://changelog.com/podcast/612\">The Moneyball approach (Changelog #612)</a></li>\n<li><a href=\"https://changelog.com/founderstalk/79\">The acquisition of a lifetime (Founders Talk #79)</a></li>\n</ul>\n</p><p>Something missing or broken? <a href=\"https://github.com/thechangelog/show-notes/blob/master/podcast/the-changelog-694.md\">PRs welcome!</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:30.604Z"
+    },
+    {
+      "id": "6244588b32d4dc9c",
+      "sourceId": "simonwillison",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "publishedAt": "2026-12-03T19:04:57.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>\n<ul>\n<li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href=\"https://github.com/simonw/datasette-graphql/issues/97\">#97</a></li>\n<li>Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. <a href=\"https://github.com/simonw/datasette-graphql/pull/106\">#106</a></li>\n<li>GraphiQL now sends queries to the correct endpoint when Datasette is running with a <code>base_url</code>, including in <a href=\"https://lite.datasette.io/\">Datasette Lite</a>. <a href=\"https://github.com/simonw/datasette-graphql/pull/106\">#106</a></li>\n<li>Now requires Datasette 1.0a47 or later.</li>\n</ul>\n<p>Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has <a href=\"\">links to those</a> in a bunch of places now, for example <a href=\"https://lite.datasette.io/?install=datasette-graphql&amp;url=https://gist.githubusercontent.com/simonw/77d1a7cdb8df33e32b5f7fcd9c31405d/raw/github.db#/graphql/github?query=%0A%7B%0A%20%20issues%20%7B%0A%20%20%20%20nodes%20%7B%0A%20%20%20%20%20%20number%0A%20%20%20%20%20%20title%0A%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20id%0A%20%20%20%20%20%20%20%20login%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A\">this one</a>.</p>\n<p>I had to bump to <a href=\"https://github.com/graphql/graphiql/blob/main/packages/graphiql/CHANGELOG.md#412\">GraphiQL 4.1.2</a> but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/graphql\">graphql</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.959Z"
+    },
+    {
+      "id": "8af16a09603a5252",
+      "sourceId": "hackernews",
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+      "publishedAt": "2026-12-03T15:11:15.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-04T15:45:29.813Z"
+    },
     {
       "id": "992686e9c7cda3b9",
       "sourceId": "simonwillison",
@@ -4920,86 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-04T13:05:42.913Z"
-    },
-    {
-      "id": "66a5be11d54aeae4",
-      "sourceId": "hackernews",
-      "title": "GitHub's new dashboard experience now the default",
-      "url": "https://github.blog/changelog/2026-10-01-new-dashboard-experience-now-the-default/",
-      "publishedAt": "2026-10-03T09:59:01.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-03T12:21:03.254Z"
-    },
-    {
-      "id": "32023900b443069d",
-      "sourceId": "hackernews",
-      "title": "Newgrounds.com – A community of games, music, and art",
-      "url": "https://www.newgrounds.com/",
-      "publishedAt": "2026-10-03T00:55:25.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-03T12:21:03.254Z"
-    },
-    {
-      "id": "b23a71d2dca41cfa",
-      "sourceId": "simonwillison",
-      "title": "Rex's Dino Store",
-      "url": "https://simonwillison.net/2026/Oct/2/rex-s-dino-store/",
-      "publishedAt": "2026-10-02T22:57:38.000Z",
-      "rawContent": "<p><strong>Museum:</strong> <a href=\"https://www.niche-museums.com/119\">Rex&#x27;s Dino Store</a></p>\n        <p>Located just before the turnstiles in the Grand Army Plaza subway station at the north end of Brooklyn's Prospect Park is this former newsstand which is now operated by a dinosaur.</p>\n<p>The density of dinosaur puns is <em>exceptional</em>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/art\">art</a>, <a href=\"https://simonwillison.net/tags/new-york\">new-york</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:43.022Z"
-    },
-    {
-      "id": "c31b3a6f6261007c",
-      "sourceId": "hackernews",
-      "title": "Apple Pass Designer",
-      "url": "https://developer.apple.com/pass-designer/",
-      "publishedAt": "2026-10-02T19:06:56.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-03T12:21:03.254Z"
-    },
-    {
-      "id": "11f369e971141459",
-      "sourceId": "hackernews",
-      "title": "gpuvis: GPU Trace Visualizer",
-      "url": "https://github.com/mikesart/gpuvis",
-      "publishedAt": "2026-10-02T16:04:48.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:42.913Z"
-    },
-    {
-      "id": "afd517ff06180871",
-      "sourceId": "github-blog",
-      "title": "AI is changing developer work. Here are three skills to strengthen.",
-      "url": "https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/",
-      "publishedAt": "2026-10-02T15:00:00.000Z",
-      "rawContent": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.0 Transitional//EN\" \"http://www.w3.org/TR/REC-html40/loose.dtd\">\n<html><body><p class=\"wp-block-paragraph\">AI is changing how developers work and apply their skills. Writing code is still essential, but developers increasingly need to know how to direct AI, evaluate its output, communicate tradeoffs, and make sound technical decisions.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The good news? You can start preparing today. Here&rsquo;s where to focus:</p>\n\n\n\n<h2 id=\"h-tip-1-learn-to-direct-ai-not-just-use-it\" class=\"wp-block-heading\">Tip #1: Learn to direct AI, not just use it.</h2>\n\n\n\n<p class=\"wp-block-paragraph\">AI is changing what execution looks like. Increasingly, great execution means defining the problem clearly, providing the right context, evaluating AI-generated code, and deciding what&rsquo;s ready to ship. As AI agents take on more of the implementation, these skills become even more valuable.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For example, imagine you&rsquo;re asked to add a new authentication flow.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A traditional workflow might look like this:</p>\n\n\n<div class=\"wp-block-code-wrapper\">\n<pre class=\"wp-block-code language-plaintext\"><code>Task: Add authentication  \n\n&rarr; Create branch  \n&rarr; Write code  \n&rarr; Run tests  \n&rarr; Open pull request</code></pre>\n<clipboard-copy aria-label=\"Copy\" class=\"code-copy-btn\" data-copy-feedback=\"Copied!\" value=\"Task: Add authentication  \n\n&rarr; Create branch  \n&rarr; Write code  \n&rarr; Run tests  \n&rarr; Open pull request\" tabindex=\"0\" role=\"button\"><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-copy js-clipboard-copy-icon\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z\"></path><path d=\"M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z\"></path></svg><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-check js-clipboard-check-icon\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg></clipboard-copy></div>\n\n\n<p class=\"wp-block-paragraph\">As AI tools become more capable and more deeply integrated into day-to-day workflows, those same skills can help you coordinate multiple AI agents. Your workflow might look more like this:</p>\n\n\n<div class=\"wp-block-code-wrapper\">\n<pre class=\"wp-block-code language-plaintext\"><code>Workspace: Add authentication  \n\nAgent 1 &#10003; Authentication ready for review \nAgent 2 &#10003; Documentation draft ready  \nAgent 3 &#10003; Test suite ready</code></pre>\n<clipboard-copy aria-label=\"Copy\" class=\"code-copy-btn\" data-copy-feedback=\"Copied!\" value=\"Workspace: Add authentication  \n\nAgent 1 &#10003; Authentication ready for review \nAgent 2 &#10003; Documentation draft ready  \nAgent 3 &#10003; Test suite ready\" tabindex=\"0\" role=\"button\"><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-copy js-clipboard-copy-icon\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z\"></path><path d=\"M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z\"></path></svg><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-check js-clipboard-check-icon\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg></clipboard-copy></div>\n\n\n<p class=\"wp-block-paragraph\">Notice what changed. You&rsquo;re still responsible for the outcome, but you&rsquo;re spending less time implementing every piece yourself. Instead, you&rsquo;re defining the work, reviewing outputs, and making the technical decisions that bring everything together.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Takeaway:</strong> Learn to direct AI agents.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://docs.github.com/copilot/how-tos/github-copilot-app/getting-started/\">Start your first agent session &gt;</a></p>\n\n\n\n<h2 id=\"h-tip-2-don-t-trust-ai-s-first-answer\" class=\"wp-block-heading\">Tip #2: Don&rsquo;t trust AI&rsquo;s first answer</h2>\n\n\n\n<p class=\"wp-block-paragraph\">AI can generate impressive solutions in seconds, but the first answer isn&rsquo;t always the best. Your experience writing clean, maintainable code can help you evaluate AI&rsquo;s output.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ask a second AI model to critique the first model&rsquo;s work, then use your own judgment to evaluate both responses.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Here&rsquo;s a prompt that shows what that might look like in practice:</p>\n\n\n<div class=\"wp-block-code-wrapper\">\n<pre class=\"wp-block-code language-plaintext\"><code>\"Write a SQL query that returns each customer's most recent order.\" \n&darr; \nAI Model #1 \n&#10003; Generates the query \n&darr; \nAI Model #2 (Critique) \n&#9888; Doesn't handle duplicate timestamps \n&#9888; Missing index recommendation \n&#9888; May perform poorly on large tables</code></pre>\n<clipboard-copy aria-label=\"Copy\" class=\"code-copy-btn\" data-copy-feedback=\"Copied!\" value=\"&quot;Write a SQL query that returns each customer's most recent order.&quot; \n&darr; \nAI Model #1 \n&#10003; Generates the query \n&darr; \nAI Model #2 (Critique) \n&#9888; Doesn't handle duplicate timestamps \n&#9888; Missing index recommendation \n&#9888; May perform poorly on large tables\" tabindex=\"0\" role=\"button\"><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-copy js-clipboard-copy-icon\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z\"></path><path d=\"M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z\"></path></svg><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-check js-clipboard-check-icon\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg></clipboard-copy></div>\n\n\n<p class=\"wp-block-paragraph\">Different AI models have different strengths and blind spots. That&rsquo;s why GitHub Copilot&rsquo;s built-in <strong>Rubber Duck agent</strong> uses a second model to critique plans, code, and tests before you move forward. A second perspective often catches issues the first model misses.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Takeaway:</strong> Trust AI enough to use it but not enough to skip review.</p>\n\n\n\n<h2 id=\"h-tip-3-use-ai-to-solve-bigger-problems\" class=\"wp-block-heading\">Tip #3: Use AI to solve bigger problems</h2>\n\n\n\n<p class=\"wp-block-paragraph\">When AI saves implementation time, developers can use that time to tackle broader problems: understanding customer needs, evaluating tradeoffs, designing better systems, and making technical decisions that AI can&rsquo;t make for them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For example:</p>\n\n\n<div class=\"wp-block-code-wrapper\">\n<pre class=\"wp-block-code language-plaintext\"><code>Issue #4821 \nTitle: Add dark mode \n\nAI \n\n&#10003; Build implementation \n&#10003; Generate tests \n&#10003; Update documentation \n\nDeveloper checklist \n\n&#9744; Validate customer problem \n&#9744; Review architectural tradeoffs \n&#9744; Check accessibility \n&#9744; Define success metrics \n&#9744; Approve solution </code></pre>\n<clipboard-copy aria-label=\"Copy\" class=\"code-copy-btn\" data-copy-feedback=\"Copied!\" value=\"Issue #4821 \nTitle: Add dark mode \n\nAI \n\n&#10003; Build implementation \n&#10003; Generate tests \n&#10003; Update documentation \n\nDeveloper checklist \n\n&#9744; Validate customer problem \n&#9744; Review architectural tradeoffs \n&#9744; Check accessibility \n&#9744; Define success metrics \n&#9744; Approve solution\" tabindex=\"0\" role=\"button\"><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-copy js-clipboard-copy-icon\"><path d=\"M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z\"></path><path d=\"M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z\"></path></svg><svg aria-hidden=\"true\" height=\"16\" viewbox=\"0 0 16 16\" version=\"1.1\" width=\"16\" class=\"octicon octicon-check js-clipboard-check-icon\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg></clipboard-copy></div>\n\n\n<p class=\"wp-block-paragraph\">As AI takes on more implementation work, the skills that distinguish great engineers become even more important: exercising sound judgment, balancing tradeoffs, and solving the right problems.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Takeaway:</strong> Let AI handle more of the implementation so you can spend more time building the judgment that helps teams make better decisions.</p>\n\n\n\n<h2 id=\"h-the-bottom-line\" class=\"wp-block-heading\">The bottom line</h2>\n\n\n\n<p class=\"wp-block-paragraph\">As developer workflows evolve, learning to work effectively with AI&mdash;and strengthening your own technical judgment&mdash;can help you adapt.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://docs.github.com/copilot/how-tos/github-copilot-app/getting-started/\">Put these ideas in practice &gt;</a></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n</body></html>\n<p>The post <a href=\"https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/\">AI is changing developer work. Here are three skills to strengthen.</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>\n",
-      "status": "nouveau",
-      "createdAt": "2026-10-03T12:21:03.615Z"
-    },
-    {
-      "id": "75e9adf76cb1c21e",
-      "sourceId": "hackernews",
-      "title": "The Legend of von Neumann [pdf]",
-      "url": "https://gwern.net/doc/math/1973-halmos.pdf",
-      "publishedAt": "2026-10-02T13:18:32.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-02T13:41:35.654Z"
-    },
-    {
-      "id": "97a5f50a708038f2",
-      "sourceId": "hackernews",
-      "title": "Show HN: Audionaut – an open-source cross-platform multitrack audio editor",
-      "url": "https://github.com/kvoltmer/Audionaut",
-      "publishedAt": "2026-10-02T08:05:48.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-02T13:41:35.654Z"
     }
   ]
 }
