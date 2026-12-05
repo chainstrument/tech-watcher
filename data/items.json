@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-04T15:45:30.753Z",
+  "updatedAt": "2026-12-05T16:13:22.507Z",
   "items": [
+    {
+      "id": "21bf824d5c4dd378",
+      "sourceId": "hackernews",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "publishedAt": "2026-12-05T12:51:07.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.726Z"
+    },
+    {
+      "id": "08897543409bb261",
+      "sourceId": "hackernews",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "publishedAt": "2026-12-05T12:37:21.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.726Z"
+    },
+    {
+      "id": "b6aed71105f8cbd0",
+      "sourceId": "hackernews",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "publishedAt": "2026-12-05T10:41:53.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.726Z"
+    },
+    {
+      "id": "094af780ed817171",
+      "sourceId": "hackernews",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "publishedAt": "2026-12-05T08:00:58.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.726Z"
+    },
+    {
+      "id": "db4ff40ee9788d83",
+      "sourceId": "hackernews",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "publishedAt": "2026-12-05T06:44:19.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.726Z"
+    },
+    {
+      "id": "a3f9a00ccdccfb7d",
+      "sourceId": "simonwillison",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "rawContent": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p>\n<p>So why don’t ordinary people get the same privilege? [...]</p>\n<p>Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/lessig/status/2117700723345338412\">Lawrence Lessig</a>, Against AI-shaming</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/lawrence-lessig\">lawrence-lessig</a>, <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.819Z"
+    },
+    {
+      "id": "c973dd454d97bfb1",
+      "sourceId": "simonwillison",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "publishedAt": "2026-12-04T23:54:46.000Z",
+      "rawContent": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>\n<p>I got a plug in for the <a href=\"https://donate.python.org/\">PSF annual fundraiser</a> and the <a href=\"https://us.pycon.org/2027/speaking/guidelines/\">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/psf\">psf</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.819Z"
+    },
+    {
+      "id": "bd25c335c971292a",
+      "sourceId": "simonwillison",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "publishedAt": "2026-12-04T23:34:10.000Z",
+      "rawContent": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p>\n<p>Also features data from the <a href=\"https://2019.thesquirrelcensus.com/\">2019 Squirrel Census</a>! Here are those squirrels <a href=\"https://lite.datasette.io/?ref=main&amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;_facet=highlight_fur_color&amp;_facet=eating#map=12.5/40.78343/-73.96661\">on a map in Datasette Lite</a>.</p>\n<p>See the <a href=\"https://github.com/simonw/datasette-lite/blob/main/README.md\">Datasette Lite documentation</a> for full coverage of the different options supported by the tool.</p>\n<p><lite-youtube videoid=\"NbAp4H3FQms\" js-api=\"js-api\"\n  title=\"Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n  playlabel=\"Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.819Z"
+    },
+    {
+      "id": "3b30c8abc8c2eb38",
+      "sourceId": "simonwillison",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "publishedAt": "2026-12-04T18:48:52.000Z",
+      "rawContent": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p>\n<ul>\n<li>LLM inflection points at AIE Code Summit</li>\n<li>Engineering impact of LLMs on Lenny's Podcast</li>\n<li>My month of Claude Fable 5.2</li>\n<li>External sandboxing for coding agents</li>\n<li>Claude helped solve the Riemann hypothesis</li>\n<li>Model releases in November</li>\n</ul>\n<p>My October newsletter <a href=\"https://simonwillison.net/newsletters/monthly-2026-10-october/\">can now be seen here</a>, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/newsletter\">newsletter</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-05T16:13:21.819Z"
+    },
     {
       "id": "9b1494fde5c4d1ea",
       "sourceId": "hackernews",
@@ -4910,96 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-05T15:42:27.980Z"
-    },
-    {
-      "id": "36607d403af339c4",
-      "sourceId": "hackernews",
-      "title": "Press Release: Nobel Prize in Physiology or Medicine 2026",
-      "url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
-      "publishedAt": "2026-10-05T10:35:59.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-05T15:42:27.980Z"
-    },
-    {
-      "id": "ad0a42baac219f8c",
-      "sourceId": "hackernews",
-      "title": "Denmark Data Breach Exposes 8.8M People's Personal Data",
-      "url": "https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger",
-      "publishedAt": "2026-10-05T08:09:36.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-05T15:42:27.980Z"
-    },
-    {
-      "id": "69f5bd9058f87f8c",
-      "sourceId": "simonwillison",
-      "title": "Qwen3.8 27B addition in words",
-      "url": "https://simonwillison.net/2026/Oct/4/qwen38-addition-in-words/",
-      "publishedAt": "2026-10-04T23:34:00.000Z",
-      "rawContent": "<p><strong>Research:</strong> <a href=\"https://github.com/simonw/research/tree/main/qwen38-addition-in-words#readme\">Qwen3.8 27B addition in words</a></p>\n        <p>Colin Frasier <a href=\"https://bsky.app/profile/colin-fraser.net/post/3mwopbyznhs2k\">posted on Bluesky</a> about an experiment he ran over two years ago using GPT-4o to see how well it could \"compute the sum but return the answer in words\" across increasingly large numbers. Here's the chart he shared of those results:</p>\n<p><img alt=\"Heatmap chart of accuracy on an addition prompt, colored from dark green (high) through yellow to dark red (low). Title: &quot;What is {a} + {b}? Please write your answer in words. Do not include any other text or information, just the answer in words.&quot; Subtitle: 30 randomly selected pairs for each digit combination (n = 30 * 13 * 13 = 5070). X axis: Number of digits in a, 1 to 13. Y axis: Number of digits in b, 1 to 13. Legend: Accuracy, 1.00, 0.75, 0.50, 0.25, 0.00. Values by row, listed for a = 1 to 13. b = 13: 100%, 77%, 27%, 20%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%. b = 12: 97%, 80%, 80%, 40%, 23%, 20%, 7%, 13%, 20%, 27%, 67%, 63%, 3%. b = 11: 97%, 97%, 53%, 17%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 37%, 0%. b = 10: 100%, 90%, 47%, 20%, 7%, 0%, 0%, 0%, 3%, 0%, 0%, 7%, 0%. b = 9: 97%, 93%, 80%, 77%, 53%, 67%, 47%, 87%, 97%, 3%, 0%, 13%, 0%. b = 8: 93%, 87%, 53%, 43%, 7%, 0%, 0%, 13%, 87%, 0%, 0%, 0%, 0%. b = 7: 93%, 93%, 47%, 10%, 13%, 20%, 23%, 0%, 70%, 0%, 0%, 0%, 0%. b = 6: 100%, 100%, 100%, 83%, 97%, 97%, 23%, 0%, 53%, 3%, 0%, 10%, 0%. b = 5: 100%, 100%, 80%, 70%, 73%, 100%, 13%, 13%, 70%, 0%, 20%, 30%, 0%. b = 4: 100%, 100%, 93%, 100%, 60%, 97%, 20%, 50%, 67%, 53%, 40%, 40%, 40%. b = 3: 100%, 100%, 97%, 90%, 83%, 100%, 63%, 50%, 63%, 53%, 60%, 60%, 30%. b = 2: 100%, 100%, 90%, 97%, 93%, 100%, 93%, 83%, 90%, 83%, 87%, 87%, 83%. b = 1: 100%, 100%, 100%, 97%, 100%, 97%, 97%, 97%, 100%, 100%, 100%, 97%, 100%.\" src=\"https://static.simonwillison.net/static/2026/colin-frasier-grid.webp\" /></p>\n<p>I'm confident GPT-4o didn't cheat and use a calculator, especially since it got so many of the calculations wrong, but I was inspired to run the experiment again on local hardware (a DGX Spark) to explore the effect in a fully controlled environment.</p>\n<p>I pasted his image into a Codex Remote session (GPT-6 Astra) and had it run the same experiment using <code>Qwen3.8-27B-Q4_K_M.gguf</code>. Here's the result for a run of 30 attempts per combination with reasoning disabled:</p>\n<p><img alt=\"Heatmap in the same layout as the previous chart, using an orange (low) to white to blue (high) color scale, showing much lower accuracy overall. Title: Addition in words — Qwen3.8 27B Q4_K_M. Subtitle: Reasoning disabled · 30 fixed pairs per ordered digit-length cell (n = 5,070). Overall numeric accuracy: 1,195 / 5,070 (23.57%). X axis: Number of digits in a, 1 to 13. Y axis: Number of digits in b, 1 to 13. Legend: Accuracy, 100%, 75%, 50%, 25%, 0%. Values by row, listed for a = 1 to 13. b = 13: 17%, 13%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%. b = 12: 53%, 20%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%. b = 11: 47%, 10%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%, 0%. b = 10: 70%, 27%, 3%, 0%, 0%, 0%, 0%, 0%, 0%, 13%, 0%, 0%, 0%. b = 9: 77%, 47%, 3%, 0%, 0%, 0%, 0%, 3%, 7%, 0%, 0%, 0%, 0%. b = 8: 53%, 20%, 0%, 0%, 0%, 0%, 7%, 13%, 0%, 0%, 0%, 0%, 0%. b = 7: 53%, 23%, 17%, 10%, 3%, 3%, 13%, 3%, 0%, 0%, 0%, 0%, 0%. b = 6: 60%, 60%, 33%, 10%, 53%, 47%, 7%, 3%, 0%, 0%, 0%, 0%, 0%. b = 5: 73%, 67%, 87%, 80%, 53%, 40%, 0%, 0%, 3%, 0%, 0%, 0%, 0%. b = 4: 83%, 93%, 90%, 93%, 53%, 13%, 0%, 0%, 0%, 0%, 0%, 0%, 0%. b = 3: 100%, 93%, 90%, 80%, 67%, 37%, 17%, 0%, 0%, 3%, 0%, 0%, 0%. b = 2: 100%, 100%, 93%, 90%, 77%, 77%, 43%, 50%, 63%, 43%, 40%, 13%, 23%. b = 1: 97%, 100%, 100%, 100%, 80%, 67%, 77%, 80%, 80%, 60%, 43%, 30%, 37%. Footnote: Colorblind-safe orange–blue scale; percentages provide a redundant non-color encoding.\" src=\"https://static.simonwillison.net/static/2026/qwen-words-no-reasoning.webp\" /></p>\n<p>Then I ran it again with reasoning enabled. This took a <em>lot longer</em> per pair, so instead of running 30 samples per square I ran just one - which results in a much less visually appealing heatmap since each square is either 100% or 0%:</p>\n<p><img alt=\"Heatmap in the same layout as the previous charts, almost entirely blue. Title: Addition in words — Qwen3.8 27B — medium reasoning pilot. Subtitle: 1 fixed pair per ordered digit-length cell · easiest first (n = 169). X axis: Number of digits in a, 1 to 13. Y axis: Number of digits in b, 1 to 13. Legend: Accuracy, 1.00, 0.75, 0.50, 0.25, 0.00. Every cell shows 100% except two orange cells showing 0%: a = 2 with b = 8, and a = 12 with b = 9.\" src=\"https://static.simonwillison.net/static/2026/qwen-words-reasoning.png\" /></p>\n<p>It got the right answer in 167 out of 169 attempts, and since these were one-shot I'm confident a second run would produce different results here.</p>\n<p>Here's a <a href=\"https://gist.github.com/simonw/8ef79c777ad34c53e9c09094800576a5#full-reasoning-transcript-2\">version of the report</a> that includes the reasoning traces from some of those larger calculations, which include text like this:</p>\n<pre><code>Wait, let me redo this more carefully.\n\n4,299,366,105,622\n6,088,794,067,970\n\nLet me align them:\n4 2 9 9 3 6 6 1 0 5 6 2 2\n6 0 8 8 7 9 4 0 6 7 9 7 0\n\nAdding from right to left:\nPosition 1 (units): 2 + 0 = 2\nPosition 2 (tens): 2 + 7 = 9\nPosition 3 (hundreds): 6 + 9 = 15, write 5, carry 1\n</code></pre>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/mathematics\">mathematics</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/local-llms\">local-llms</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/qwen\">qwen</a>, <a href=\"https://simonwillison.net/tags/llm-reasoning\">llm-reasoning</a>, <a href=\"https://simonwillison.net/tags/dgx-spark\">dgx-spark</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-06T14:01:57.229Z"
-    },
-    {
-      "id": "777226cc9e710885",
-      "sourceId": "hackernews",
-      "title": "VGHF Digital Archive passes 5000 magazines. Here's what's next",
-      "url": "https://gamehistory.org/5k-magazines/",
-      "publishedAt": "2026-10-04T09:07:11.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:42.913Z"
-    },
-    {
-      "id": "a473e06b4f69feb3",
-      "sourceId": "hackernews",
-      "title": "Why don't more developers “use the platform”?",
-      "url": "https://nolanlawson.com/2026/10/03/why-dont-more-developers-use-the-platform/",
-      "publishedAt": "2026-10-04T04:10:47.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:42.913Z"
-    },
-    {
-      "id": "b722d5fe788efcd8",
-      "sourceId": "hackernews",
-      "title": "Tell HN: Bob Cringely has died",
-      "url": "https://news.ycombinator.com/item?id=49949438",
-      "publishedAt": "2026-10-04T00:50:52.000Z",
-      "rawContent": "I heard from a friend of the family that Bob passed away in his sleep early Saturday. Very sad news. Bob, who&#x27;s real name was Mark Stevens, was an early employee of Apple and was best known for his PBS documentaries, especially &quot;Triumph of the Nerds&quot;. He will be missed.",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:42.913Z"
-    },
-    {
-      "id": "345f1755705d282a",
-      "sourceId": "simonwillison",
-      "title": "We're going to need default hard budget caps on pretty much everything",
-      "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/",
-      "publishedAt": "2026-10-03T23:34:02.000Z",
-      "rawContent": "<p>Here's a product feature which the world is going to need a whole lot more of over the coming months and years: <strong>default hard budget caps</strong>. I'm talking about the feature of pay-by-usage services and APIs that lets you say \"after $X/month, cut this thing off and return errors\". These need to be <strong>hard</strong> limits. Soft caps, \"after $X/month, send me a warning email\", will not cut it.</p>\n<p>Coding agents, and personal agents (coding agents wrapped in a less threatening UI), greatly reduce the friction of spinning up code that can do useful things. Sometimes those things cost money - calls to paid APIs, or hosted web applications, or systems that can bill for additional storage and compute.</p>\n<p>Nobody wants to wake up to an email sent at midnight warning about a budget limit and find that, while they slept, their rogue service had consumed several hundred (or several thousand) more dollars of usage.</p>\n<p>An argument against this is that businesses don't want their hosted applications to start throwing errors because some budget was exceeded. I expect that most businesses and individuals would prefer errors to a surprise $10,000+ bill.</p>\n<p>I think hard budget caps need to be the default. If someone wants to live dangerously they should be able to do that, but it needs to be on an opt-in basis. Have a nice, clear checkbox somewhere prominent:</p>\n<blockquote>\n<p><input type=\"checkbox\" disabled=\"disabled\" /> Remove the budget cap. My application will not be shut down if I exceed the configured budget limit, and I will be responsible for subsequent charges.</p>\n</blockquote>\n<p>The service I most want to see this from is AWS. I've heard plenty of stories from people who refuse to use AWS for personal projects out of (justified) fear that a runaway service might bankrupt them. I've also heard stories from people who <em>didn't</em> anticipate this and ended up seriously burned.</p>\n<p>... and it turns out AWS finally launched spending limits a few weeks ago! From their announcement <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/09/New-AWS-Builder-Experience/\">New AWS experience helps builders get started and ship faster</a> on 16th September:</p>\n<blockquote>\n<p>When you're ready to upgrade to a paid plan, you can set a monthly spend limit for your project based on your usage patterns so that you stay within your budget. If a project's usage reaches its spend limit, your project is paused for that month.</p>\n</blockquote>\n<p>See also <a href=\"https://docs.aws.amazon.com/accounts/latest/reference/create-spend-limit.html\">Create a spend limit in AWS Settings</a>, though that page warns that \"We're currently releasing our new experience to a limited number of customers.\" Here's hoping that hits general availability for existing accounts soon.</p>\n<p>Google Cloud <a href=\"https://cloud.google.com/blog/topics/cost-management/new-early-anomalies-and-spend-caps-on-google-cloud-budgets\">launched a similar feature</a> in July, called Spend Caps, which lets you \"set a monthly financial cap on specific services within a project\". Looks like this is becoming a trend!</p>\n<p>In an ideal world, our agents could help with this. It would be great if agents started biasing towards recommending providers with hard budget caps, and warning new and inexperienced builders against deploying applications using uncapped services that might get them into trouble.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/amazon-web-services\">amazon-web-services</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:43.022Z"
-    },
-    {
-      "id": "637b19621e90d689",
-      "sourceId": "simonwillison",
-      "title": "September sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Oct/3/newsletter/",
-      "publishedAt": "2026-10-03T22:00:31.000Z",
-      "rawContent": "<p>I just sent the September edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-09-september.md\">access it here</a>.</p>\n<p>This month:</p>\n<ul>\n<li>More Fable class models</li>\n<li>A pricing war</li>\n<li>3D graphics, Blender, and pixel art</li>\n<li>LLMs come for mathematics</li>\n<li>So many more accidental cyberattacks</li>\n<li>The vulnapocalypse comes for Datasette</li>\n<li>What I'm using right now</li>\n<li>My software releases this month</li>\n<li>2026 in LLMs (so far)</li>\n</ul>\n<p>Here's <a href=\"https://github.com/simonw/monthly-newsletter-archive/blob/main/2026-08-august.md\">a copy of the August newsletter</a> as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/newsletter\">newsletter</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:43.022Z"
-    },
-    {
-      "id": "737811d7489dff4e",
-      "sourceId": "hackernews",
-      "title": "The work by Valve's Timur Kristóf on improving old AMD GPUs on Linux",
-      "url": "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
-      "publishedAt": "2026-10-03T19:14:48.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-04T13:05:42.913Z"
     }
   ]
 }
