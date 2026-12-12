@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-12T00:18:07.167Z",
+  "updatedAt": "2026-12-12T22:58:50.490Z",
   "items": [
+    {
+      "id": "3e80f8f72468b186",
+      "sourceId": "hackernews",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "publishedAt": "2026-12-12T21:44:48.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.019Z"
+    },
+    {
+      "id": "03fade185dea7601",
+      "sourceId": "hackernews",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "publishedAt": "2026-12-12T21:35:37.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.019Z"
+    },
+    {
+      "id": "432c58aad003066a",
+      "sourceId": "hackernews",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "publishedAt": "2026-12-12T21:13:04.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.019Z"
+    },
+    {
+      "id": "02592788b837243f",
+      "sourceId": "hackernews",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "publishedAt": "2026-12-12T18:11:14.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.019Z"
+    },
+    {
+      "id": "072f3c385730ead7",
+      "sourceId": "hackernews",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.019Z"
+    },
+    {
+      "id": "921bd3f501f17f11",
+      "sourceId": "simonwillison",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "rawContent": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p>\nThe <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p>\n<p>The <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">latest release</a> of that plugin adds support for <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, so you can get AI assistance constructing your GraphQL queries.</p>\n<p>This video demonstrates <code>datasette-graphql</code> and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.</p>\n<p><lite-youtube videoid=\"3t8vW4eu6eM\" js-api=\"js-api\"\n  title=\"Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\"\n  playlabel=\"Play: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/graphql\">graphql</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.262Z"
+    },
     {
       "id": "42167409d519f2db",
       "sourceId": "hackernews",
@@ -22,6 +82,16 @@
       "createdAt": "2026-12-12T00:18:06.179Z"
     },
     {
+      "id": "ba4a52074ba01104",
+      "sourceId": "simonwillison",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "rawContent": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p>\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p>\n<p>OpenAI's self-reported benchmarks are strong:</p>\n<blockquote>\n<p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p>\n</blockquote>\n<p>Artificial Analysis still <a href=\"https://x.com/ArtificialAnlys/status/2131467789378683090\">rate Fable 5.2 Max a point ahead of GPT 6. Astra Max</a>, but with this note about the cost:</p>\n<blockquote>\n<p>GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead</p>\n</blockquote>\n<p>And notably for OpenAI subscribers and API users:</p>\n<blockquote>\n<p>We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.</p>\n</blockquote>\n<p>A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks.</p>\n<p>The model is also multi-modal beyond just image inputs. From <a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\">the new model page</a>:</p>\n<blockquote>\n<p>In the Responses API, you can send <a href=\"https://developers.openai.com/api/docs/guides/audio-understanding\">audio</a> directly, use the <a href=\"https://developers.openai.com/api/docs/guides/tools-video-understanding\">video understanding tool</a> to inspect a recording, or use <a href=\"https://developers.openai.com/api/docs/guides/persistent-reasoning\">persistent reasoning</a> to let Astra work toward a goal across multiple tool calls.</p>\n</blockquote>\n<p>Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new <code>video_read_call</code> tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded <code>audio/wav</code> audio data.</p>\n<p>That persistent reasoning mode lets you run <em>really</em> long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion:</p>\n<pre><code>reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}\n</code></pre>\n<p>I <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F3d3d7376c24ed5cdf837906de6811c81#response-4\">ran some pelicans</a> at low, medium, high, xhigh, and max. Here's xhigh and max:</p>\n<div style=\"display: flex; gap: 10px;\">\n  <img\n    src=\"https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp\"\n    style=\"width: calc((100% - 10px) / 2); height: auto; align-self: flex-start;\"\n    alt=\"A colorful cartoon illustration of a white pelican with an enormous yellow and orange beak riding a red bicycle to the right. A red scarf flutters behind it, and its dark-tipped wing grips the handlebars next to a little golden bell. Its long orange legs reach down to the pedals, with the nearer foot on the lower pedal. A circular seaside backdrop features a turquoise sky and sea, a yellow sun, white clouds and distant birds. The illustration has thick dark blue outlines against a cream background.\"\n  >\n  <img\n    src=\"https://static.simonwillison.net/static/2026/astra-6.3-max.webp\"\n    style=\"width: calc((100% - 10px) / 2); height: auto; align-self: flex-start;\"\n    alt=\"A slightly different version of the same cartoon pelican riding a red bicycle. The pelican is plumper, with a larger eye, a deeper orange beak pouch, a white wingtip gripping the handlebars and two ends of its red scarf streaming behind it. The bicycle has lost its red mudguards and has a more curved frame. The pedaling position is reversed, with the nearer foot now on the upper pedal. There's a layering error where the back foot and pedal are drawn in front of the rear wheel when they should be behind it.\"\n  >\n</div>\n\n<p>I really like the illustration style here (<a href=\"https://static.simonwillison.net/static/2026/openai-pelicans-november-2026.html\">previous OpenAI models for comparison</a>). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.</p>\n<p>Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is <a href=\"https://twitter.com/sharifshameem/status/2131470229683548483\">this recreated video</a> of the Sutro Baths in San Francisco, manifested by Sharif Shameem.\n\n    <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=50857431\">Hacker News</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle\">pelican-riding-a-bicycle</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a>, <a href=\"https://simonwillison.net/tags/gpt\">gpt</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.262Z"
+    },
+    {
       "id": "2ae4826d00590771",
       "sourceId": "hackernews",
       "title": "Portable Markdown – A PDF Alternative",
@@ -30,6 +100,16 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-12-12T00:18:06.179Z"
+    },
+    {
+      "id": "ceabf40805ab1a5b",
+      "sourceId": "simonwillison",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "publishedAt": "2026-12-11T21:16:05.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p>\n        <blockquote>\n<ul>\n<li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href=\"https://github.com/simonw/datasette-graphql/pull/110\">#110</a></li>\n</ul>\n</blockquote>\n<p>Demonstrated in <a href=\"https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/\">my latest advent video</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/graphql\">graphql</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-12T22:58:49.262Z"
     },
     {
       "id": "1a6b30badb691c99",
@@ -4920,86 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-12T16:36:09.563Z"
-    },
-    {
-      "id": "ab91ee9162f42d35",
-      "sourceId": "hackernews",
-      "title": "GLM-Legal: Advancing Agentic Legal Intelligence",
-      "url": "https://z.ai/blog/glm-legal",
-      "publishedAt": "2026-10-12T16:11:45.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-12T16:36:09.563Z"
-    },
-    {
-      "id": "818cf62a3bb0a7f8",
-      "sourceId": "simonwillison",
-      "title": "web-edit 0.1a0",
-      "url": "https://simonwillison.net/2026/Oct/12/web-edit/",
-      "publishedAt": "2026-10-12T15:54:36.000Z",
-      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/web-edit/releases/tag/0.1a0\">web-edit 0.1a0</a></p>\n        <p>I was working on a project from my phone using Codex Remote when I found myself wanting to edit a credentials file without round-tripping those credentials through the LLM itself.</p>\n<p>So... I had Codex and GPT-6 Astra Extra High build this Python web app which provides a web UI for viewing and editing files in a folder. It's intended to be run over Tailscale, so I can have an agent start this running and then edit files via my Tailscale network directly from my phone.</p>\n<p>Here's the interface for browsing files in a folder:</p>\n<p><img alt=\"Screenshot of a web file manager interface. Header reads &quot;WORKSPACE&quot; above the title &quot;Files&quot;, with buttons &quot;Refresh&quot;, &quot;Upload files&quot; and &quot;New file&quot; (dark green). A breadcrumb shows &quot;web-edit / web_edit / static&quot;. A table with columns &quot;Name&quot;, &quot;Size&quot;, &quot;Modified&quot; lists four files, each with &quot;Download ↓&quot; and &quot;Delete&quot; links: &quot;app.css&quot; 8.4 KB Oct 12, 2026; &quot;app.js&quot; 671.5 KB Oct 12, 2026; &quot;index.html&quot; 4.3 KB Oct 12, 2026 (underlined, as if hovered); &quot;THIRD_PARTY_LICENSES.txt&quot; 32.3 KB Oct 12, 2026. Below the table: &quot;Images under 2 MB appear inline. Select a text file to edit it.&quot; A panel below is labelled &quot;UPLOAD QUEUE&quot; with heading &quot;Add files&quot; and a &quot;Close&quot; button. It has a &quot;Destination folder&quot; text field containing &quot;web_edit&quot;, then a dashed drop zone reading &quot;Choose files or drop them here&quot; and &quot;Set a path and filename for each file before uploading.&quot; with a &quot;Choose Files&quot; button and the text &quot;no files selected&quot;. A greyed-out &quot;Upload files&quot; button sits at the bottom right.\" src=\"https://static.simonwillison.net/static/2026/web-edit.webp\" /></p>\n<p>Editing uses <a href=\"https://codemirror.net\">CodeMirror 6</a> - I was going to use <a href=\"https://microsoft.github.io/monaco-editor/\">Monaco</a> but that still doesn't have a great mobile experience yet.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/tailscale\">tailscale</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/codex\">codex</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-13T14:53:30.805Z"
-    },
-    {
-      "id": "be694a2809d4800f",
-      "sourceId": "hackernews",
-      "title": "French supermarkets suffer fridge shutdown after 'unprecedented' cyberattack",
-      "url": "https://uk.finance.yahoo.com/news/french-supermarket-chains-cyberattack-forced-115141288.html",
-      "publishedAt": "2026-10-12T15:36:21.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-12T16:36:09.563Z"
-    },
-    {
-      "id": "97e026a93ef159e9",
-      "sourceId": "hackernews",
-      "title": "Show HN: PS2 games statically recompiled to WebAssembly",
-      "url": "https://github.com/snuri00/ps2-web-recomp",
-      "publishedAt": "2026-10-12T06:46:53.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-12T16:36:09.563Z"
-    },
-    {
-      "id": "2f5855ec66718315",
-      "sourceId": "simonwillison",
-      "title": "datasette-ports 0.4",
-      "url": "https://simonwillison.net/2026/Oct/12/datasette-ports/",
-      "publishedAt": "2026-10-12T04:57:07.000Z",
-      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-ports/releases/tag/0.4\">datasette-ports 0.4</a></p>\n        <p>My plugin for detecting and listing all Datasette instances on the current machine now works with the latest version, and displays the detected PID as well. Knowing the PID makes it easier to <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/#a-sampling-profiler\">attach the new Python 3.15 profiler</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-13T14:53:30.805Z"
-    },
-    {
-      "id": "1359074c93e6b5ed",
-      "sourceId": "hackernews",
-      "title": "Don't Put Tilde In Your Path",
-      "url": "https://disconnect3d.pl//2026/10/02/dont-put-tilde-in-your-path/",
-      "publishedAt": "2026-10-11T12:13:13.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-11T13:52:02.544Z"
-    },
-    {
-      "id": "33268a3ef04a66c3",
-      "sourceId": "hackernews",
-      "title": "Valen's Memory Safety: A New Kind of Borrow Checking",
-      "url": "https://verdagon.dev/blog/valen-group-borrowing",
-      "publishedAt": "2026-10-11T12:06:22.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-11T13:52:02.544Z"
-    },
-    {
-      "id": "2a779a9898efce2a",
-      "sourceId": "hackernews",
-      "title": "I paid people to try and follow my README",
-      "url": "https://shkspr.mobi/blog/2026/10/i-paid-people-to-try-and-follow-my-readme/",
-      "publishedAt": "2026-10-11T11:47:29.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-11T13:52:02.544Z"
     }
   ]
 }
