@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-22T14:52:14.948Z",
+  "updatedAt": "2026-12-23T14:43:56.249Z",
   "items": [
+    {
+      "id": "a56637d799072153",
+      "sourceId": "hackernews",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.073Z"
+    },
+    {
+      "id": "5c3b445c3c5f2c12",
+      "sourceId": "hackernews",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "publishedAt": "2026-12-23T13:18:34.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.073Z"
+    },
+    {
+      "id": "8534027eddb6bcc6",
+      "sourceId": "hackernews",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "publishedAt": "2026-12-23T12:36:47.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.073Z"
+    },
+    {
+      "id": "772401b2d9abb155",
+      "sourceId": "simonwillison",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "rawContent": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>\n<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Boris Cherny</a>, We are entering the software singularity</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/boris-cherny\">boris-cherny</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai-assisted-programming\">ai-assisted-programming</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.236Z"
+    },
+    {
+      "id": "bf0b0fed3c4178cc",
+      "sourceId": "hackernews",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "publishedAt": "2026-12-23T08:07:08.000Z",
+      "rawContent": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There&#x27;s no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.073Z"
+    },
+    {
+      "id": "c2adbc2301fa7669",
+      "sourceId": "hackernews",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "publishedAt": "2026-12-23T06:27:34.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.073Z"
+    },
+    {
+      "id": "92c366383e30cea8",
+      "sourceId": "simonwillison",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "rawContent": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>\n<p>The video features these plugins, all created by Alex:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li>\n</ul>\n<p><lite-youtube videoid=\"37mhB09h6E4\" js-api=\"js-api\"\n  title=\"Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n  playlabel=\"Play: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/opentelemetry\">opentelemetry</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.236Z"
+    },
+    {
+      "id": "eb850db32ab8532e",
+      "sourceId": "simonwillison",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.236Z"
+    },
+    {
+      "id": "9a919a35cbf83acc",
+      "sourceId": "simonwillison",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p>\n        <blockquote>\n<ul>\n<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.236Z"
+    },
+    {
+      "id": "f4b33855187dd6d1",
+      "sourceId": "simonwillison",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p>\n<p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.236Z"
+    },
+    {
+      "id": "c0c57f6011b7b19b",
+      "sourceId": "github-blog",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "rawContent": "<p>Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.</p>\n<p>A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in <a href=\"https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/\">our first post about Qubot</a>.</p>\n<p>But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.</p>\n<p>Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.</p>\n<p>This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions.</p>\n<h2 id=\"why-we-built-two-learning-loops\" tabindex=\"-1\"><span id=\"h-why-we-built-two-learning-loops\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#why-we-built-two-learning-loops\">Why we built two learning loops<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>These automations run separately from Qubot's user-driven tasks, allowing them to search through more history than Qubot could while responding to a user request.</p>\n<p>Both learning loops produce context artifacts, but every artifact must follow three core principles:</p>\n<ul>\n<li>Actionable: It should meaningfully improve Qubot's future behavior or capabilities.</li>\n<li>Generalizable: It should capture reusable knowledge that applies to a class of future tasks, rather than just one example.</li>\n<li>Non-obvious: It should add genuinely new information beyond what Qubot already knows.</li>\n</ul>\n<p>If an artifact doesn’t follow these principles, it’s most likely noise and should be left out because it wastes tokens, competes with more useful knowledge, and can even misdirect the agent. The goal here is to identify lessons that make Qubot better at solving future tasks rather than accumulate as much context as possible.</p>\n<p>For Qubot, we put this into practice with two different schedules and outputs. A nightly automation builds a searchable library from queries that Hubbers already write. A weekly automation reviews Qubot's session logs and proposes focused fixes through pull requests. Each learning loop runs as frequently as possible, but only when enough evidence has accumulated to make its output meaningful.</p>\n<h2 id=\"learning-from-query-history-with-a-nightly-automation\" tabindex=\"-1\"><span id=\"h-learning-from-query-history-with-a-nightly-automation\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#learning-from-query-history-with-a-nightly-automation\">Learning from query history with a nightly automation<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Our query logs are full of dashboard refreshes, health checks, and queries that run again and again with a different date. To build a library Qubot can learn from, we need to find the queries that capture a reusable way to answer a real question. Our nightly job does that in four stages.</p>\n<p><img src=\"https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png\" alt=\"Diagram of the nightly query library pipeline. Runs daily, offline: Query history (every query run against the warehouse) flows to Keep what&#x27;s proven (rank by real adoption, recency, and analytical depth), then Describe in plain English (an AI agent enriches the query with a description of what it answers), then Query library (proven queries, searchable by meaning). At request time, Qubot finds precedents in the library before writing SQL. A note reads: Only a limited number of queries per engine survive curation each day. Descriptions are reused across runs, so the agent only ever sees genuinely new queries.\"></p>\n<p><strong>Observe a broad set of work:</strong> Pull raw query history from both query engines over a rolling lookback window.</p>\n<p><strong>Curate the queries:</strong> Raw query logs can be noisy. Turning that noise into a query library worth learning from requires three filtering stages.</p>\n<ul>\n<li><strong>Shape filtering</strong>. We select successful, human-initiated ad hoc queries with a meaningful analytical structure, such as joins, grouping, CTEs, or window functions, and filter out queries generated by orchestration tools like Airflow.</li>\n<li><strong>Fingerprinting</strong>. We normalize each query text so the same query with different dates, limits, literals, comments, or formatting collapses into one fingerprint, then keep one representative for each fingerprint. This prevents a repeated pattern from flooding the query library.</li>\n<li><strong>Quality scoring</strong>. We rank candidates by multi-user and multi-day adoption, recency decay, analytical richness, and cost penalties. Then we apply diversity caps per user and schema, so no single power user or domain dominates. The key assumption is that a query that several people ran on several days probably encodes an important query pattern.</li>\n</ul>\n<p>An agent views each query and generates a description of what business problem it answers or what insights the query provides. This makes each query searchable by intent rather than SQL or KQL query text. We store descriptions by engine, fingerprint, prompt version, and model, so we don't spend tokens redescribing the same query every night.</p>\n<p>Each enriched query is then written to a daily partitioned table that is searchable by Qubot at request time.</p>\n<h3 id=\"does-it-work\" tabindex=\"-1\"><span id=\"h-does-it-work\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#does-it-work\">Does it work?<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h3>\n<p>We evaluated the query-history automation with our offline evaluation framework, which we use for every Qubot change. We ran a test suite of easy, medium, and hard questions against a baseline with the feature disabled.</p>\n<p>With the library enabled, accuracy on hard questions rose by about 20 percentage points, with no meaningful increase in response time.</p>\n<p>When Qubot finds a past query that answers a similar question, the example shows it which tables to use, how to join them, and how to aggregate the results. In some cases, Qubot can adapt the query with only minor changes.</p>\n<h2 id=\"learning-from-recurring-failures-with-a-weekly-automation\" tabindex=\"-1\"><span id=\"h-learning-from-recurring-failures-with-a-weekly-automation\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#learning-from-recurring-failures-with-a-weekly-automation\">Learning from recurring failures with a weekly automation<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>The second automation analyzes Qubot's past session logs to find ways to improve.</p>\n<p>Recall how Qubot works: when someone posts a question via the Qubot chat interface, a Copilot Cloud Agent session gets triggered in the Qubot GitHub repository. Each of those conversations leaves behind a complete session log containing Qubot's reasoning, tool calls, failed queries, retries, and user corrections.</p>\n<p>We never used those logs, despite suspecting they were our richest signal about Qubot's weaknesses because we didn’t have an easy way to act on them. Reading a week of session logs by hand is a full-time job, and the payoff from any single log is close to zero. The value appears only in aggregate, making this work especially well-suited for automation.</p>\n<p>For this learning loop, we scheduled repository-specific Copilot automation that analyzes Qubot's past agent sessions and identifies improvements to its skills, agent instructions, and data catalog. It looks for recurring failure patterns like the same error, user correction, missing instruction, or catalog gap. When it finds one, it checks the pattern against the current state of the repository and opens a single pull request.  It runs weekly and we’ve been merging a steady stream of improvements since launch.</p>\n<p>Here are two examples:</p>\n<ul>\n<li>\n<p><strong>A catalog fix:</strong> In one of the weekly automations, Qubot repeatedly tried and failed to use a table path mentioned by our data catalog. Each session eventually succeeded, so the issue was never detected by the user. The agent was able to attribute the issue to stale documentation that went unnoticed, and it opened a pull request to correct the catalog entry.</p>\n</li>\n<li>\n<p><strong>A skill fix:</strong> Another week, the automation found that Qubot’s KQL guidance assumed column types were consistent across databases. When the types differed, Qubot’s first query failed and it had to retry. The automation opened a pull request to update the guidance so Qubot could account for those differences on the first try.</p>\n</li>\n</ul>\n<p>Qubot recovered in both cases, so the underlying problems were easy to miss by busy teams. Reviewing sessions together lets the automation spot recurring failures and propose fixes before Qubot has to work around them again.</p>\n<h2 id=\"what-comes-next\" tabindex=\"-1\"><span id=\"h-what-comes-next\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/#what-comes-next\">What comes next<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Qubot now has two ways to learn between requests. Every night, it gains new examples from queries real Hubbers have run. Every week, a review of its session logs looks for recurring problems and proposes fixes through pull requests.</p>\n<p>Our mission remains making access to data and insights at GitHub truly self-serve. Giving Qubot a way to learn between runs brings us closer to that goal and marks a meaningful step toward agents that can improve themselves over time.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/\">What if your data analytics agent can learn in between requests?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-23T14:43:55.427Z"
+    },
     {
       "id": "9977487bdcb96aca",
       "sourceId": "hackernews",
@@ -4890,116 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-24T11:54:29.152Z"
-    },
-    {
-      "id": "4906ded72c396dea",
-      "sourceId": "hackernews",
-      "title": "OBS Studio 33",
-      "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.0",
-      "publishedAt": "2026-10-24T04:49:58.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-24T11:54:29.152Z"
-    },
-    {
-      "id": "d1879513a33727bd",
-      "sourceId": "simonwillison",
-      "title": "battledrones v14: Compass Rose, a four player map",
-      "url": "https://simonwillison.net/2026/Oct/24/battledrones/",
-      "publishedAt": "2026-10-24T03:59:57.000Z",
-      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/battledrones/releases/tag/v14\">battledrones v14: Compass Rose, a four player map</a></p>\n        <p>I added four player online mode to <a href=\"https://simonwillison.net/2026/Oct/20/battledrones/\">Battledrones</a> - previous maps were limited to two.</p>\n<p>Here's the initial prompt I used: </p>\n<blockquote>\n<p><code>Add a new map for a four player battle - four way rotational symmetry, up to four AI players, works with the WebSocket non-audio based multiplayer mode so up to four human players can join (any spare slots use AI)</code></p>\n</blockquote>\n<p>Claude Opus 5.5 added a new map called \"Compass Rose\" and modified the WebSockets multiplayer network code to support up to four players for that map, joining via share links or QR codes.</p>\n<p><img alt=\"The new map does indeed look a bit like a rose - it uses the cold and ice biome. Also shown are purple robots battling on the map.\" src=\"https://raw.githubusercontent.com/simonw/battledrones/v14/progress-shots/v14/compass-rose.jpg\" /></p>\n<p>The new teams use robots themed in purple and green, joining the existing blue and red designs. You can preview those colors in <a href=\"https://simonw.github.io/battledrones/models.html\">the updated model browser</a>.</p>\n<p>Here's <a href=\"https://simonw.github.io/battledrones/v14/?replay=https://gist.githubusercontent.com/simonw/faa550a002b25a78f1c88a64217786c1/raw/4ff9b03de71d757cd33eb5d1a0e388155b6c20e5/compass.json\">a replay link</a> to watch a four way AI battle with the \"Goliath Armada\" mutator turned on, where each side starts with four giant Goliath mech units.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/game-design\">game-design</a>, <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-25T12:25:12.306Z"
-    },
-    {
-      "id": "93fe052dfccec831",
-      "sourceId": "hackernews",
-      "title": "Around a dozen banking apps began specifically permitting GrapheneOS",
-      "url": "https://grapheneos.social/@GrapheneOS/117492375462459244",
-      "publishedAt": "2026-10-24T01:15:14.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-24T11:54:29.152Z"
-    },
-    {
-      "id": "17f7d1b64ced91e5",
-      "sourceId": "hackernews",
-      "title": "Birdwatching rewires the brain and slows cognitive decline",
-      "url": "https://www.bbc.com/future/article/20261019-birdwatching-rewires-the-brain-and-slows-cognitive-decline",
-      "publishedAt": "2026-10-23T22:04:55.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-26T14:01:29.991Z"
-    },
-    {
-      "id": "1560ea04dee0e58a",
-      "sourceId": "simonwillison",
-      "title": "Quick Study",
-      "url": "https://simonwillison.net/2026/Oct/23/quick-study-painter/",
-      "publishedAt": "2026-10-23T21:35:13.000Z",
-      "rawContent": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/quick-study-painter\">Quick Study</a></p>\n        <p>Prompt <a href=\"https://claude.ai/share/71adda96-193f-4f2a-97c0-454e08066afb\">to Claude Opus 5.5 High</a>:</p>\n<blockquote>\n<p><code>Build an artifact where you open a photo and it rapidly (in a few seconds) paints a version of that photo using a canvas element and simulated paintbrush</code></p>\n</blockquote>\n<p>See also <a href=\"https://simonwillison.net/2026/Aug/25/pelican-watercolor/\">my previous experiment</a> getting Claude Fable to simulate a watercolor illustration with P5.js.</p>\n<p><img alt=\"A simulated oil painting of a photograph of a heron\" src=\"https://static.simonwillison.net/static/2026/heron-oil.webp\" /></p>\n<p>Quick Study uses <a href=\"https://en.wikipedia.org/wiki/Sobel_operator\">Sobel edge detection</a>, with no external libraries beyond Google Fonts.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/tools\">tools</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-24T11:54:29.341Z"
-    },
-    {
-      "id": "9e0308113d32ae3f",
-      "sourceId": "simonwillison",
-      "title": "Introducing Kimi K3.1 Pro",
-      "url": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
-      "publishedAt": "2026-10-23T19:40:54.000Z",
-      "rawContent": "<p><strong><a href=\"https://www.kimi.ai/blog/kimi-k3-1-pro\">Introducing Kimi K3.1 Pro</a></strong></p>\nKimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, but Moonshot  promise \"Full model weights will be released by Nov 4, 2026\".</p>\n<p>They're also offering a \"Highspeed\" version that's 2-3x faster, at twice the price (except for input token cache hits, which are priced the same).</p>\n<p>The <a href=\"https://platform.kimi.ai/docs/pricing/chat\">US dollar pricing</a> is $2.00/million tokens for input and $10/million for output - the same as GPT-6.1 Sol and half the price of Claude Opus 5.5.</p>\n<p>Moonshot's own benchmarks show Kimi as approximately level with Opus 5.5 and GPT-6 Astra - beating them on a few benchmarks, coming close on others.</p>\n<p>Artificial Analysis <a href=\"https://artificialanalysis.ai/models/kimi-k3-1-pro\">scored Kimi at 55</a> - ahead of Claude Fable 5.1, GPT-6 Astra, and Gemini 4 Argon (all at 53) and behind only Claude Opus 5.5 (58).</p>\n<p>This is the first time a (soon-to-be) open weight model has scored this highly against the frontier.</p>\n<p>I tried it out via the <a href=\"https://platform.kimi.ai/docs/get-your-api-key\">Moonshot API</a> using the <a href=\"https://llm.datasette.io/en/stable/other-models.html#openai-endpoint\">llm openai endpoint</a> command I added to <a href=\"https://llm.datasette.io/en/stable/changelog.html#v0-32\">LLM 0.32</a> back in August:</p>\n<pre><code>llm openai endpoint \\\n  https://api.moonshot.ai/v1 \\\n  --key kimi \\\n  -m kimi-k3.1-pro \\\n  \"Generate an SVG of a pelican riding a bicycle\" \\\n  --responses \\\n  -o reasoning_effort low \\\n  &gt; kimi-k3.1-pro-pelican-low.stdout.txt \\\n  2&gt; kimi-k3.1-pro-pelican-low.stderr.txt\n</code></pre>\n<p><code>llm openai endpoint</code> can run prompts against any OpenAI-compatible endpoint but doesn't log the results, hence the extra options to save stdout and stderr (the reasoning trace).</p>\n<p>Here <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F9b7181492209387da1d4f53002f26663\">are the pelicans</a> I got for Kimi K3.1 Pro on the three reasoning levels it supports -  low, medium, and max. This is max:</p>\n<p><img alt=\"It's pretty solid - feet are on the pedals, bicycle frame is good, nice beak. Both legs are on the same side of the Fram though.\" src=\"https://static.simonwillison.net/static/2026-10-23/image-2.png\" /></p>\n<p>For comparison, I ran fresh <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Feba9a4283c9e94cbbb5325902a3921a8\">pelicans against Kimi K3</a> on those three reasoning levels.\n\n    <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=50212065\">Hacker News</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/llm-pricing\">llm-pricing</a>, <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle\">pelican-riding-a-bicycle</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a>, <a href=\"https://simonwillison.net/tags/ai-in-china\">ai-in-china</a>, <a href=\"https://simonwillison.net/tags/moonshot\">moonshot</a>, <a href=\"https://simonwillison.net/tags/kimi\">kimi</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-24T11:54:29.341Z"
-    },
-    {
-      "id": "bf44de9e544de4cb",
-      "sourceId": "hackernews",
-      "title": "Kimi K3.1 Pro and K3.1 Pro Highspeed",
-      "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
-      "publishedAt": "2026-10-23T16:59:08.000Z",
-      "rawContent": "<a href=\"https:&#x2F;&#x2F;www.kimi.com&#x2F;code&#x2F;docs&#x2F;en&#x2F;kimi-code&#x2F;models.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.kimi.com&#x2F;code&#x2F;docs&#x2F;en&#x2F;kimi-code&#x2F;models.html</a><p><a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;kimi-k3-1-pro\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;kimi-k3-1-pro</a><p><a href=\"https:&#x2F;&#x2F;www.modelcompare.ai&#x2F;blog&#x2F;china-open-source-ai\" rel=\"nofollow\">https:&#x2F;&#x2F;www.modelcompare.ai&#x2F;blog&#x2F;china-open-source-ai</a>",
-      "status": "nouveau",
-      "createdAt": "2026-10-24T11:54:29.152Z"
-    },
-    {
-      "id": "8c285bd437575eca",
-      "sourceId": "hackernews",
-      "title": "Start Doing Graph Theory",
-      "url": "https://vertex.degree/",
-      "publishedAt": "2026-10-23T13:49:50.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-28T13:53:57.650Z"
-    },
-    {
-      "id": "6961cf70fece2ae2",
-      "sourceId": "hackernews",
-      "title": "Swedish government offices to ban ChatGPT and Claude",
-      "url": "https://www.sverigesradio.se/artikel/chat-gpt-och-claude-forbjuder-regeringskansliet",
-      "publishedAt": "2026-10-23T11:39:54.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-23T12:29:43.715Z"
-    },
-    {
-      "id": "078b41e2b15912e7",
-      "sourceId": "hackernews",
-      "title": "Is this the new cyber normal?",
-      "url": "https://drew.silcock.dev/blog/is-this-the-new-cyber-normal/",
-      "publishedAt": "2026-10-23T11:04:53.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-23T12:29:43.715Z"
-    },
-    {
-      "id": "c9acdb51c4ea130f",
-      "sourceId": "hackernews",
-      "title": "Job Loss and Cortisone Mania",
-      "url": "https://tilschuenemann.de/job-loss-cortisone-mania",
-      "publishedAt": "2026-10-23T10:31:24.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-23T12:29:43.715Z"
     }
   ]
 }
