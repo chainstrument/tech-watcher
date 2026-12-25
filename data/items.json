@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-24T14:43:41.216Z",
+  "updatedAt": "2026-12-25T14:36:42.007Z",
   "items": [
+    {
+      "id": "8561ce065e3cd2a9",
+      "sourceId": "hackernews",
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.455Z"
+    },
+    {
+      "id": "f535926134f0822c",
+      "sourceId": "hackernews",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "publishedAt": "2026-12-25T13:10:21.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.455Z"
+    },
+    {
+      "id": "c98b06a8815b28fb",
+      "sourceId": "hackernews",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "publishedAt": "2026-12-25T12:45:18.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.455Z"
+    },
+    {
+      "id": "4bb83deed9165c19",
+      "sourceId": "simonwillison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "rawContent": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p>\n<p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\">datasette-sparklines</a>, which turns JSON arrays of numbers into little inline charts. It's <a href=\"https://pypi.org/project/datasette-sparklines/\">on PyPI</a> and you can try it <a href=\"https://simonwillison.net/u/13n\">in Datasette Lite</a>.</p>\n<p><lite-youtube videoid=\"28nDezBQD38\" js-api=\"js-api\"\n  title=\"How I build and release Datasette plugins (Datasette Advent Day 25)\"\n  playlabel=\"Play: How I build and release Datasette plugins (Datasette Advent Day 25)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.558Z"
+    },
+    {
+      "id": "a756c2995a7bc765",
+      "sourceId": "hackernews",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "publishedAt": "2026-12-25T11:12:12.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.455Z"
+    },
+    {
+      "id": "4cbfdd8eeca26412",
+      "sourceId": "simonwillison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "rawContent": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>\n<p><lite-youtube videoid=\"Vv4sgzu250g\" js-api=\"js-api\"\n  title=\"Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n  playlabel=\"Play: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.558Z"
+    },
     {
       "id": "033c47c46bd6dfba",
       "sourceId": "hackernews",
@@ -60,6 +120,16 @@
       "rawContent": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p>\n<p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>\n<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href=\"https://agent.datasette.io/\">Datasette Agent</a> backend that runs against your existing <a href=\"https://openrouter.ai/\">OpenRouter</a> account.</p>\n<p><lite-youtube videoid=\"gC27QLuCSAA\" js-api=\"js-api\"\n  title=\"Datasette Edit (Datasette Advent Day 23)\"\n  playlabel=\"Play: Datasette Edit (Datasette Advent Day 23)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/openrouter\">openrouter</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
       "status": "nouveau",
       "createdAt": "2026-12-24T14:43:40.772Z"
+    },
+    {
+      "id": "12e8114589503195",
+      "sourceId": "hackernews",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "publishedAt": "2026-12-23T19:17:45.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-25T14:36:41.455Z"
     },
     {
       "id": "a56637d799072153",
@@ -4930,76 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-27T13:03:42.449Z"
-    },
-    {
-      "id": "c15b1e3c66d84564",
-      "sourceId": "simonwillison",
-      "title": "GPT-6.1 Terra",
-      "url": "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
-      "publishedAt": "2026-10-26T23:53:07.000Z",
-      "rawContent": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-1-terra/\">GPT-6.1 Terra</a></strong></p>\nIt's always interesting to note which aspects of a new model are emphasized in the release announcement.</p>\n<p>In the case of GPT-6.1 Terra, OpenAI went with visual reasoning and computer use:</p>\n<blockquote>\n<p>We’re introducing <strong>GPT-6.1 Terra</strong>, a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing. A significant step up from GPT‑5.6 Terra, it excels at the communication and computer-based tasks that fill the workday, from drafting proposals and interpreting technical drawings to filling out forms and editing videos.</p>\n</blockquote>\n<p>Terra sits in the same position as Sonnet in the Anthropic model collection - not the cheapest or the most expensive, making it harder to decide when to use it.</p>\n<p>Computer use is a good example of a task that benefits from a less expensive model, since you might put it to work on automated, repetitive tasks.</p>\n<p>OpenAI's Ted Sanders provided some useful advice in <a href=\"https://news.ycombinator.com/item?id=50248124#50249160\">a comment</a> on Hacker News:</p>\n<blockquote>\n<p>In the case of GPT-6.1 Terra, I'd say Terra is probably better than Astra and Sol at technical communication, similar on vision and computer use (but much faster!), and a bit worse on most other things. For API developers, it's a nice midrange option if you want something cheaper than Sol but a lot smarter than Luna (especially for vision / computer use / communication). For subscribers, it's not a bombshell release - if you're hitting usage limits, maybe it helps you go a bit further, and if you want clearer communication or faster computer use, it can be a nice option to select.</p>\n</blockquote>\n<p>Here are <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F855d951d12c68eccca5374cd7d4f834e\">the pelicans</a> for the different reasoning levels. This pelican <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F855d951d12c68eccca5374cd7d4f834e#reasoning-2\">for \"max\"</a> cost <a href=\"https://www.llm-prices.com/#it=16&amp;ot=22629&amp;sel=gpt-6.1-terra\">11.3161 cents</a> and took 4 minutes and 11 seconds:</p>\n<p><img alt=\"It's a good pelican and a good bicycle - correctly shaped frame, feet n pedals either side of the frame, has the same color scheme as the others in the GPT-6 and GPT-6.1 families.\" src=\"https://static.simonwillison.net/static/2026-10-26/terra-max.webp\" /></p>\n<p>Here's <a href=\"https://static.simonwillison.net/static/2026/openai-pelicans-october-2026.html\">a new comparison grid</a> showing pelicans for every reasoning level of OpenAI's current frontier lineup: GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, and GPT-6 Luna.</p>\n<p>GPT-6.1 Terra is priced at $1/million input tokens and $5/million output - almost half the price of GPT-5.6 Terra and GPT-6.1 Sol, and around 10x the price of GPT-6 Luna.\n\n    <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=50248124\">Hacker News</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/llm-pricing\">llm-pricing</a>, <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle\">pelican-riding-a-bicycle</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a>, <a href=\"https://simonwillison.net/tags/gpt\">gpt</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.712Z"
-    },
-    {
-      "id": "de56fb996b09bd29",
-      "sourceId": "simonwillison",
-      "title": "Quoting Jason Koebler",
-      "url": "https://simonwillison.net/2026/Oct/26/jason-koebler/",
-      "publishedAt": "2026-10-26T19:00:25.000Z",
-      "rawContent": "<blockquote cite=\"https://www.404media.co/chatgpt-keeps-telling-people-404-media-can-solve-their-tech-support-problems/\"><p>Because big tech platforms essentially do not have customer support and make it impossible for their users to contact a human, many people experiencing run-of-the-mill tech problems have turned to ChatGPT. And, increasingly, ChatGPT is telling people that have normal tech support problems that they have discovered something journalistically notable and that 404 Media, specifically, can help them.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://www.404media.co/chatgpt-keeps-telling-people-404-media-can-solve-their-tech-support-problems/\">Jason Koebler</a>, ChatGPT Keeps Telling People 404 Media Can Solve Their Tech Support Problems</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/jason-koebler\">jason-koebler</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/journalism\">journalism</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/ai-misuse\">ai-misuse</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/chatgpt\">chatgpt</a>, <a href=\"https://simonwillison.net/tags/404-media\">404-media</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.712Z"
-    },
-    {
-      "id": "db71bb0ca35a8120",
-      "sourceId": "simonwillison",
-      "title": "webframe: evaluated as a scraper and a sandbox",
-      "url": "https://simonwillison.net/2026/Oct/26/webframe-evaluation/",
-      "publishedAt": "2026-10-26T16:15:00.000Z",
-      "rawContent": "<p><strong>Research:</strong> <a href=\"https://github.com/simonw/research/tree/main/webframe-evaluation#readme\">webframe: evaluated as a scraper and a sandbox</a></p>\n        <p><a href=\"https://github.com/tractordev/webframe\">webframe</a> is a neat little project from Jeff Lindsay which lets you \"run a web page like a program\" - you point it at a URL or file and it executes it in a hidden headless web view and outputs <code>console.log()</code> to standard output and any exceptions to standard error.</p>\n<p>It's written in Go on top of the <a href=\"https://github.com/crgimenes/glaze\">glaze</a> library, which provides access to a system browser (\"WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows\") so it doesn't need to bundle its own browser engine.</p>\n<p>It reminds me of my own <a href=\"https://shot-scraper.datasette.io/en/stable/javascript.html\">shot-scraper javascript</a> tool, albeit in a much smaller package that doesn't depend on Playwright.</p>\n<p>I had Claude Opus 5.5 <a href=\"https://claude.ai/code/cshk_01MX3aJH8vDGmGSj1xH9BYhj2HviVvLDaJbiELHyDoReYT\">put it through its paces</a> and prepare a research report for me. Here's the prompt I used:</p>\n<blockquote>\n<p><code>Explore https://github.com/tractordev/webframe try running it and put it though its paces, build a few exploratory prototypes, then evaluate it as a potential sandboxing tool and as a tool for scraping web pages using the same patterns encouraged by the \"shot-scraper JavaScript\" command (see simonw/shot-scraper on GitHub, docs directory)</code></p>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/browsers\">browsers</a>, <a href=\"https://simonwillison.net/tags/go\">go</a>, <a href=\"https://simonwillison.net/tags/javascript\">javascript</a>, <a href=\"https://simonwillison.net/tags/jeff-lindsay\">jeff-lindsay</a>, <a href=\"https://simonwillison.net/tags/shot-scraper\">shot-scraper</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.712Z"
-    },
-    {
-      "id": "1e78eb133dbbef2d",
-      "sourceId": "hackernews",
-      "title": "Fixing Tool-Call Accuracy in vLLM",
-      "url": "https://www.ubicloud.com/blog/fixing-tool-call-accuracy-in-vllm",
-      "publishedAt": "2026-10-26T12:59:48.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-26T14:01:29.991Z"
-    },
-    {
-      "id": "51cae7d2eea867a7",
-      "sourceId": "hackernews",
-      "title": "Tasks as Code: Move Your Tickets into the Repository",
-      "url": "https://typemill.net/knowledge-hub/tasks-as-code",
-      "publishedAt": "2026-10-26T11:15:43.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-26T14:01:29.991Z"
-    },
-    {
-      "id": "0a22ca9b02e1869e",
-      "sourceId": "hackernews",
-      "title": "Switzerland. Block by block. At 1:1 scale",
-      "url": "https://blocks.manifold3d.ch/",
-      "publishedAt": "2026-10-26T08:46:09.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-26T14:01:29.990Z"
-    },
-    {
-      "id": "452814709e1615f5",
-      "sourceId": "simonwillison",
-      "title": "Seam Cutter",
-      "url": "https://simonwillison.net/2026/Oct/25/seam-cutter/",
-      "publishedAt": "2026-10-25T15:10:19.000Z",
-      "rawContent": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/seam-cutter\">Seam Cutter</a></p>\n        <p>I built this weird and very specific cropping tool - it lets you create a horizontal or vertical cut across an image, then slide the two sides relative to each other. Effectively it lets you crop out a section in the middle of an image.</p>\n<p>I wanted this because I often use <a href=\"https://apps.apple.com/us/app/tailor-screenshot-stitching/id926653095\">Tailor</a> on my iPhone to stitch several screenshots together into lot long image, but sometimes I find myself wanting to crop out a section in the middle - to redact an irrelevant prompt from a transcript, for example.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/tools\">tools</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-26T14:01:30.158Z"
     }
   ]
 }
