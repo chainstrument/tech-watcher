@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-25T14:36:42.007Z",
+  "updatedAt": "2026-12-26T14:01:04.255Z",
   "items": [
+    {
+      "id": "699c3c38bef265ad",
+      "sourceId": "hackernews",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "publishedAt": "2026-12-26T13:08:10.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.253Z"
+    },
+    {
+      "id": "ee52b32892d2027c",
+      "sourceId": "hackernews",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "publishedAt": "2026-12-26T10:26:18.000Z",
+      "rawContent": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.253Z"
+    },
+    {
+      "id": "421042f0916d81e4",
+      "sourceId": "simonwillison",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "rawContent": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">pic 2</a>) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">Sholto Douglas, Anthropic</a>, in response to <a href=\"https://twitter.com/wufang40615703/status/2136311263143874671\">Fang Wu's complaint</a> that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.377Z"
+    },
+    {
+      "id": "e7303f4598385f62",
+      "sourceId": "hackernews",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.253Z"
+    },
+    {
+      "id": "d71b1494e47c5cb5",
+      "sourceId": "hackernews",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "publishedAt": "2026-12-25T19:53:20.000Z",
+      "rawContent": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?<p>As for myself, I&#x27;ve finally read A Tale of Two Cities, by Charles Dickens.<p>The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It&#x27;s the first thriller&#x2F;crime series I&#x27;ve read in a long time and it made me want to read more of this sort of stories.<p>I attempted James Joyce&#x27;s Ulysses for the third time and at this point I&#x27;m ready to accept that it&#x27;s not for me.<p>The last book I&#x27;ve read this year that I&#x27;d recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.253Z"
+    },
+    {
+      "id": "1f702447bc5ab4c1",
+      "sourceId": "hackernews",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.253Z"
+    },
+    {
+      "id": "249103414a4ff87b",
+      "sourceId": "simonwillison",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "rawContent": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says &quot;Do not open!&quot; A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on high, above a play button.\" src=\"https://static.simonwillison.net/static/2026/pelican-carols.webp\" /></a></p>\n<p>Don't miss the diva pelican hidden in the gift box at the back of the scene!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.377Z"
+    },
     {
       "id": "8561ce065e3cd2a9",
       "sourceId": "hackernews",
@@ -50,6 +120,16 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-12-25T14:36:41.455Z"
+    },
+    {
+      "id": "64ff10c9281d930c",
+      "sourceId": "simonwillison",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "rawContent": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.net/static/2026/datasette-sparklines.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "status": "nouveau",
+      "createdAt": "2026-12-26T14:01:03.377Z"
     },
     {
       "id": "4cbfdd8eeca26412",
@@ -4920,86 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-28T13:53:57.650Z"
-    },
-    {
-      "id": "2cf23206607f40da",
-      "sourceId": "simonwillison",
-      "title": "Quoting Terk Terkowitz",
-      "url": "https://simonwillison.net/2026/Oct/28/terk-terkowitz/",
-      "publishedAt": "2026-10-28T10:09:07.000Z",
-      "rawContent": "<blockquote cite=\"https://www.aboutamazon.com/news/company-news/amazon-software-engineer-role-guideline-ai\"><p>If your work does not benefit from current AI tooling, that is a finding, not a failing. Document why, share it with your community of peers, bring it to your manager, and work to find solutions. An engineer who can explain where AI does not yet help their work is demonstrating the judgement we are asking for.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://www.aboutamazon.com/news/company-news/amazon-software-engineer-role-guideline-ai\">Terk Terkowitz</a>, An update from Amazon engineering leadership on the role of the developer in the age of AI</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/amazon\">amazon</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/agentic-engineering\">agentic-engineering</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-28T13:53:57.831Z"
-    },
-    {
-      "id": "001b60c8250b041f",
-      "sourceId": "hackernews",
-      "title": "Git for the US Code",
-      "url": "https://lexifina.com/blog/git-for-the-us-code",
-      "publishedAt": "2026-10-28T01:47:50.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-28T13:53:57.650Z"
-    },
-    {
-      "id": "8333c89d9d7c203a",
-      "sourceId": "simonwillison",
-      "title": "Game Boy Color on My Conference Badge",
-      "url": "https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/",
-      "publishedAt": "2026-10-27T19:34:18.000Z",
-      "rawContent": "<p><strong><a href=\"https://spf13.com/p/game-boy-color-on-my-conference-badge/\">Game Boy Color on My Conference Badge</a></strong></p>\nI'm at GitHub Universe this week and, <a href=\"https://simonwillison.net/2025/Oct/28/github-universe-badge/\">similar to last year</a>, the conference badge is a full-blown color screen computer.</p>\n<p>I've been hacking around with it again, and then I ran into with Steve Francia... who worked with Gemini to get a <a href=\"https://spf13.com/p/zelda-on-my-conference-badge/\">full NES emulator</a> working on it, and then went a step further and deployed an emulator for both the Game Boy and the Game Boy Color.</p>\n<p>Which means, if you can obtain the ROM, you can run <a href=\"https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening\">The Legend of Zelda: Link's Awakening</a> on your conference badge!</p>\n<p><img alt=\"Photo of the badge running Zelda, in full color, with visible touch buttons below the screen.\" src=\"https://static.simonwillison.net/static/2026-10-27/IMG_9339.jpeg\" /></p>\n<p>A neat feature of the badge is that you can turn it upside down and then use game controller touch buttons that are built into the badge body.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/games\">games</a>, <a href=\"https://simonwillison.net/tags/github\">github</a>, <a href=\"https://simonwillison.net/tags/hardware-hacking\">hardware-hacking</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/steve-francia\">steve-francia</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-28T13:53:57.831Z"
-    },
-    {
-      "id": "c6fe857ce6102977",
-      "sourceId": "hackernews",
-      "title": "Software may be getting worse, but it used to be horrible",
-      "url": "https://www.bitlog.com/2026/10/27/software-may-be-getting-worse-but-it-used-to-be-horrible/",
-      "publishedAt": "2026-10-27T11:30:35.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.449Z"
-    },
-    {
-      "id": "39973e9d451dfefe",
-      "sourceId": "hackernews",
-      "title": "Python's experimental JIT to be removed",
-      "url": "https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c/",
-      "publishedAt": "2026-10-27T11:17:57.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.449Z"
-    },
-    {
-      "id": "0fa71fcc03f57574",
-      "sourceId": "hackernews",
-      "title": "Wikipedia's Cleanup of AI-Generated Content",
-      "url": "https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup",
-      "publishedAt": "2026-10-27T11:08:15.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.449Z"
-    },
-    {
-      "id": "1003094b5fee5db8",
-      "sourceId": "hackernews",
-      "title": "AI promised less work. I've never worked more",
-      "url": "https://oioannou.com/blog/ai-promised-less-work/",
-      "publishedAt": "2026-10-27T11:08:14.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.449Z"
-    },
-    {
-      "id": "431b8578b387a0d7",
-      "sourceId": "hackernews",
-      "title": "Roblox downloaded 145GB models from us (including adult content) without asking",
-      "url": "https://open3dlab.com/news/roblox-downloaded-145-gb-of-models-from-our-sites/",
-      "publishedAt": "2026-10-27T10:27:50.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-27T13:03:42.449Z"
     }
   ]
 }
