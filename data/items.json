@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-28T17:36:11.903Z",
+  "updatedAt": "2026-12-29T15:40:53.197Z",
   "items": [
+    {
+      "id": "014fff1eb78e78fd",
+      "sourceId": "hackernews",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "publishedAt": "2026-12-29T14:34:56.000Z",
+      "rawContent": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)<p>The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.<p>You can try both models on our website (processes the audio on your own device, no telemetry).<p>This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!<p>We&#x27;d love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead!<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kantiai&#x2F;kanti-tts\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kantiai&#x2F;kanti-tts</a>\nHugging Face: <a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;kantiml&#x2F;kanti-tiny\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;kantiml&#x2F;kanti-tiny</a>",
+      "status": "nouveau",
+      "createdAt": "2026-12-29T15:40:51.913Z"
+    },
+    {
+      "id": "06faff96d109c16e",
+      "sourceId": "hackernews",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-29T15:40:51.913Z"
+    },
+    {
+      "id": "424bd4d980979d4c",
+      "sourceId": "hackernews",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "publishedAt": "2026-12-29T13:22:29.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-29T15:40:51.913Z"
+    },
+    {
+      "id": "8b9d52501178ccbe",
+      "sourceId": "hackernews",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-29T15:40:51.913Z"
+    },
     {
       "id": "b0a25f471285ecf6",
       "sourceId": "hackernews",
@@ -120,6 +160,16 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-12-27T14:18:40.277Z"
+    },
+    {
+      "id": "a767b0ce606a2e2f",
+      "sourceId": "hackernews",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "publishedAt": "2026-12-26T17:03:18.000Z",
+      "rawContent": "",
+      "status": "nouveau",
+      "createdAt": "2026-12-29T15:40:51.913Z"
     },
     {
       "id": "699c3c38bef265ad",
@@ -4950,56 +5000,6 @@
       "rawContent": "",
       "status": "nouveau",
       "createdAt": "2026-10-30T13:55:16.636Z"
-    },
-    {
-      "id": "49d99f09e516b736",
-      "sourceId": "simonwillison",
-      "title": "API credits benefit for eligible ChatGPT subscriptions",
-      "url": "https://simonwillison.net/2026/Oct/29/api-credits/",
-      "publishedAt": "2026-10-29T22:48:29.000Z",
-      "rawContent": "<p><strong><a href=\"https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions\">API credits benefit for eligible ChatGPT subscriptions</a></strong></p>\nEarlier this month Anthropic <a href=\"https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/#api-credits\">announced a generous new benefit</a> for their Max and Team subscriptions: $100, $200, and $500 per month subscribers would get the equivalent quantity of (expiring) credits to use with the Anthropic API.</p>\n<p>OpenAI have now launched pretty much exactly the same deal: if you have a $100, $200, or $500 subscription plan with them you now get that same quantity of credits to apply to one of your API organizations.</p>\n<p>I maintain subscriptions with both companies, so this is great news for me! I may even ship some public-facing demos now that the credits are already covered by my existing subscriptions.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/llm-pricing\">llm-pricing</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-30T13:55:16.878Z"
-    },
-    {
-      "id": "541ef083bcb7fa92",
-      "sourceId": "hackernews",
-      "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
-      "url": "https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8",
-      "publishedAt": "2026-10-29T21:38:59.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-30T13:55:16.636Z"
-    },
-    {
-      "id": "a41c6b1e5e903c63",
-      "sourceId": "simonwillison",
-      "title": "Building a multiplayer game world with autonomous Fable-class models",
-      "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
-      "publishedAt": "2026-10-29T17:00:26.000Z",
-      "rawContent": "<p><strong><a href=\"https://twitter.com/jsnnsa/status/2115623382721126826\">How I Built the Most AI-Pilled Company in the World</a></strong></p>\nDon't be put off by the clickbait headline, this piece by Jacob Sansbury describing how they are building <a href=\"https://spawn.co\">Spawn</a> is a fascinating exploration of the bleeding edge of what's possible with agentic engineering against frontier models.</p>\n<p>Spawn is a massively multiplayer gaming environment where players can use prompts (to the in-game agent, Savi) to modify the game world.</p>\n<p>I fired it up on my phone for a few minutes and was able to prompt a castle into existence, then a dragon, then ride the dragon to fly around that castle.</p>\n<p><img alt=\"Two mobile screenshots side by side from a 3D voxel-style game. Left: a first-person view from the saddle of a small teal dragon, its neck with pale diamond markings and two curved white horns in the foreground, flying toward a dark stone castle with tall teal-gray conical spires, glowing windows and teal pennants, on a rocky island in a lake with green and snowy hills behind. Top bar: profile icon, &quot;keep it&quot;, &quot;your den&quot; dropdown, &quot;+ new game&quot; button and a &quot;...&quot; menu. Right side: icon buttons and a portrait of a white-haired, freckled character labeled &quot;tap to talk&quot;. Bottom right buttons: &quot;JUMP&quot; and &quot;USE&quot;. Right: the same game with the chat panel open over the castle scene. Top bar: &quot;your den&quot; dropdown, &quot;+ new game&quot;. Button: &quot;earlier ↑&quot;. User message: &quot;Make the dragon smaller and land it next to me again&quot;. Replies from the white-haired character: &quot;on it. shrinking it to a pony-sized dragon and landing it right beside you.&quot; Then: &quot;it's a little dragon now and you're already up on it over the lake. your view sits right in its saddle, horns ahead. fly back to the house and look down. saw your screen just now: flying over the water, the neck and horns ahead, the house on the far shore&quot; Then: &quot;oh, idea: USE while flying could breathe fire instead, with JUMP held to land. want it?&quot; Input box: &quot;what do you want to bring in?&quot; Buttons below: upload, a small pixel-art icon, &quot;lock in&quot; and a microphone.\" src=\"https://static.simonwillison.net/static/2026-10-29/IMG_9406.webp\" /></p>\n<p>By Jacob's telling, Spawn is now being developed autonomously by a swarm of Fable-powered agents costing over $3 million in tokens <em>per month</em> (\"we spend 30x payroll on AI tokens\").</p>\n<blockquote>\n<p>Our agents change the live code directly and ship to production hourly, so they read every error, bug report and metric themselves. About 60% of our work starts from a production error, a Savi bug report (Savi is the AI you build games with in Spawn), something odd in our logs, or a feature request.</p>\n<p>Savi files bugs herself. When a user hits one, or Savi hits one in the product, she files it. It goes straight to an agent that decides whether it's a real bug to fix, something we won't fix, or intentional design that needs a decision. Usually it becomes a change, delivered to that user within an hour, with a message in the same chat.</p>\n</blockquote>\n<p>This is <a href=\"https://en.wikipedia.org/wiki/Continuous_deployment\">continuous deployment</a> turned up to 11:</p>\n<blockquote>\n<p>A loop this tight only works if it never stops, so we treat an hour without a ship as a SEV-0, our most severe kind of incident. Unshipped changes pile up, and every problem already in production lasts longer. The feedback slows down too. An agent can only keep a few hours of work in its head, so shipping faster than that actually helps it stay coherent. [...]</p>\n<p>We can roll back a broken change in 30 seconds, exactly where it's broken and nowhere else. When a monitor or a log alert fires, it starts or wakes an agent that owns the incident, and we break things on purpose to test that those recovery paths work.</p>\n</blockquote>\n<p>My eyebrows raised at least a dozen times reading this. I have trouble imagining this style of development working on software with higher stakes for when something goes wrong, but for a game this appears to be working surprisingly well.</p>\n<p>Jacob says that Fable 5 (and then 5.1) was the model that made this level of autonomy possible. Opus 5.5 doesn't quite hack it for them, and when they tried GPT-6 Astra to apply fixes from a security review everything stopped working:</p>\n<blockquote>\n<p>Every feature had been disabled and marked to be turned on again once the security fixes were done. Astra had gone through our whole product and made the insecure things secure by turning them off.</p>\n</blockquote>\n<p>These kinds of extreme experiments are why I'm <a href=\"https://simonwillison.net/2026/Oct/28/vibe-game-development/\">excited about game development</a> as a substrate for exploring the edges of what today's coding agents can do.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/game-design\">game-design</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/agentic-engineering\">agentic-engineering</a>, <a href=\"https://simonwillison.net/tags/claude-mythos-fable\">claude-mythos-fable</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-30T13:55:16.878Z"
-    },
-    {
-      "id": "95cafd4597e819bb",
-      "sourceId": "simonwillison",
-      "title": "Quoting Ben Hylak",
-      "url": "https://simonwillison.net/2026/Oct/29/ben-hylak/",
-      "publishedAt": "2026-10-29T14:06:27.000Z",
-      "rawContent": "<blockquote cite=\"https://twitter.com/benhylak/status/2115172657910120740\"><p>every product i use should just be a headless mcp, that feeds into an agent, where i never have to think about anything underneath.</p>\n<p>except for our product, of course. </p>\n<p>in our product, customers love the ui and love us very much.</p>\n<p>we're special that way.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/benhylak/status/2115172657910120740\">Ben Hylak</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/model-context-protocol\">model-context-protocol</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a></p>",
-      "status": "nouveau",
-      "createdAt": "2026-10-30T13:55:16.878Z"
-    },
-    {
-      "id": "739a364c99d60f8c",
-      "sourceId": "hackernews",
-      "title": "Read the letter the FBI sent MLK to try to convince him to kill himself (2014)",
-      "url": "https://www.vox.com/xpress/2014/11/12/7204453/martin-luther-king-fbi-letter",
-      "publishedAt": "2026-10-29T13:40:04.000Z",
-      "rawContent": "",
-      "status": "nouveau",
-      "createdAt": "2026-10-29T14:00:19.007Z"
     }
   ]
 }
